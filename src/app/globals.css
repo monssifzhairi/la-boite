@@ -108,3 +108,42 @@
     color: var(--color-bordeaux);
   }
 }
+
+/* ------------------------------------------------------------------ */
+/* Mode présentation (projection)                                       */
+/* ------------------------------------------------------------------ */
+@layer base {
+  /* Le deck occupe l'écran : aucun défilement parasite pendant la projection. */
+  .presentation-root {
+    background: var(--color-ivoire);
+  }
+
+  .presentation-root main {
+    overflow: hidden;
+  }
+
+  /* Typographie calibrée pour un vidéoprojecteur : corps de texte généreux. */
+  .presentation-root {
+    font-size: 18px;
+  }
+
+  @media (min-width: 1280px) {
+    .presentation-root {
+      font-size: 20px;
+    }
+  }
+}
+
+/* Impression des notes du présentateur (une page A4 par groupe). */
+@media print {
+  @page {
+    margin: 14mm;
+  }
+  body {
+    background: #fff;
+  }
+  .print\:px-0 {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
