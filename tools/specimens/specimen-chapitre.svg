@@ -5,6 +5,11 @@
     <feColorMatrix type="saturate" values="0"/>
     <feComponentTransfer><feFuncA type="linear" slope="0.042"/></feComponentTransfer>
   </filter>
+  <linearGradient id="voileTexte" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#f2e8d4" stop-opacity="0.94"/>
+    <stop offset="72%" stop-color="#f2e8d4" stop-opacity="0.86"/>
+    <stop offset="100%" stop-color="#f2e8d4" stop-opacity="0"/>
+  </linearGradient>
   <filter id="ombrePlanche" x="-8%" y="-8%" width="116%" height="116%">
     <feGaussianBlur stdDeviation="10"/>
   </filter>
@@ -57,33 +62,28 @@
 <g transform="translate(76 1030)" stroke="#a8842c" stroke-width="1.5" fill="#f2e8d4"><rect x="-10" y="-10" width="20" height="20"/><rect x="-10" y="-10" width="20" height="20" transform="rotate(45)"/></g>
 <g transform="translate(1844 1030)" stroke="#a8842c" stroke-width="1.5" fill="#f2e8d4"><rect x="-10" y="-10" width="20" height="20"/><rect x="-10" y="-10" width="20" height="20" transform="rotate(45)"/></g>
 <text x="118" y="112" font-family="Jost" font-size="17" letter-spacing="3" fill="#a8842c">XIV</text><text x="1810" y="1012" text-anchor="end" font-family="Jost" font-size="16" letter-spacing="5" fill="#4d443a">14 / 25</text>
-<image x="986" y="176" width="830" height="439" href="_planche_chapitre.jpg" preserveAspectRatio="xMaxYMid slice"/>
-<rect x="986" y="176" width="830" height="439" fill="none" stroke="#2a0d13" stroke-width="1.3" opacity="0.62"/>
-<rect x="993" y="183" width="816" height="425" fill="none" stroke="#2a0d13" stroke-width="0.55" opacity="0.34"/>
-<text x="1401.0" y="659" text-anchor="middle" font-family="Jost" font-size="14" font-style="italic" fill="#6b5a45" letter-spacing="0.7">Planche VIII — les bracelets « soleil et lune », refusés par Lalla Zoubida.</text>
-<text x="150" y="196" font-family="Jost" font-size="16" letter-spacing="7" fill="#a8842c">CHAPITRE VIII</text>
-<text x="144" y="262" font-family="Cormorant Garamond Light" font-weight="700" font-size="76" fill="#2a0d13">Les bracelets</text>
-<text x="144" y="334" font-family="Cormorant Garamond Light" font-weight="700" font-size="76" fill="#2a0d13">et la bagarre</text>
-<line x1="150" y1="392" x2="620" y2="392" stroke="#a8842c" stroke-width="1.3"/>
-<text x="150" y="444" font-family="Cormorant Garamond Light" font-style="italic" font-size="26" fill="#5e1224">Une sortie familiale au souk tourne au conflit : l'argent, la honte</text>
-<text x="150" y="478" font-family="Cormorant Garamond Light" font-style="italic" font-size="26" fill="#5e1224">et la superstition s'y mêlent.</text>
-<text x="150" y="556" font-family="Jost" font-size="16" letter-spacing="2" fill="#a8842c">I</text>
-<text x="198" y="556" font-family="Source Serif 4" font-size="20" fill="#2a0d13">La chaleur vide le msid : les cours se déplacent dans un petit</text>
-<text x="198" y="582" font-family="Source Serif 4" font-size="20" fill="#2a0d13">sanctuaire.</text>
-<line x1="150" y1="618" x2="690" y2="618" stroke="#2a0d13" stroke-width="0.6" opacity="0.2"/>
-<text x="150" y="630" font-family="Jost" font-size="16" letter-spacing="2" fill="#a8842c">II</text>
-<text x="198" y="630" font-family="Source Serif 4" font-size="20" fill="#2a0d13">Le père emmène sa famille au souk des bijoutiers.</text>
-<line x1="150" y1="666" x2="690" y2="666" stroke="#2a0d13" stroke-width="0.6" opacity="0.2"/>
-<text x="150" y="678" font-family="Jost" font-size="16" letter-spacing="2" fill="#a8842c">III</text>
-<text x="198" y="678" font-family="Source Serif 4" font-size="20" fill="#2a0d13">Une bagarre éclate avec un dellal : le père a le visage</text>
-<text x="198" y="704" font-family="Source Serif 4" font-size="20" fill="#2a0d13">ensanglanté.</text>
-<line x1="150" y1="740" x2="690" y2="740" stroke="#2a0d13" stroke-width="0.6" opacity="0.2"/>
-<text x="150" y="752" font-family="Jost" font-size="16" letter-spacing="2" fill="#a8842c">IV</text>
-<text x="198" y="752" font-family="Source Serif 4" font-size="20" fill="#2a0d13">Lalla Zoubida refuse les bracelets, qu'elle croit maléfiques.</text>
-<line x1="150" y1="826" x2="150" y2="930" stroke="#a8842c" stroke-width="2.4"/>
-<text x="178" y="846" font-family="Jost" font-size="14" letter-spacing="4" fill="#a8842c">À RETENIR</text>
-<text x="178" y="886" font-family="Cormorant Garamond Light" font-style="italic" font-size="25" fill="#5e1224">La superstition et la rumeur aggravent une situation déjà fragile.</text>
-<line x1="120" y1="972" x2="1800" y2="972" stroke="#2a0d13" stroke-width="0.7" opacity="0.22"/>
-<text x="120" y="990" font-family="Jost" font-size="13" letter-spacing="1.6" fill="#4d443a">FAIT · S2, S4, S6 · D1 : quelques fiches placent l'incident au chapitre VII ; S2, S4, S6 et le texte du chapitre le situent au VIII.</text>
+<text x="150" y="190" font-family="Jost" font-size="16" letter-spacing="7" fill="#a8842c">CHAPITRE VIII</text>
+<text x="144" y="276" font-family="Cormorant Garamond Light" font-weight="700" font-size="78" fill="#2a0d13">Les bracelets et la bagarre</text>
+<text x="1100" y="226" font-family="Cormorant Garamond Light" font-style="italic" font-size="25" fill="#5e1224">L'argent, la honte et la superstition.</text>
+<line x1="1100" y1="214" x2="1240" y2="214" stroke="#a8842c" stroke-width="1.4"/>
+<image x="150" y="320" width="1620" height="300" href="_planche_lampe.jpg" preserveAspectRatio="xMinYMax slice"/>
+<rect x="150" y="320" width="1620" height="300" fill="none" stroke="#2a0d13" stroke-width="1.3" opacity="0.62"/>
+<rect x="157" y="327" width="1606" height="286" fill="none" stroke="#2a0d13" stroke-width="0.55" opacity="0.34"/>
+<text x="150" y="654" text-anchor="start" font-family="Jost" font-size="14" font-style="italic" fill="#6b5a45" letter-spacing="0.7">Planche VIII — la lampe du msid, et le corridor où l'enfant s'égarait.</text>
+<text x="150" y="712" font-family="Jost" font-size="16" letter-spacing="2" fill="#a8842c">I</text>
+<text x="198" y="712" font-family="Source Serif 4" font-size="20" fill="#2a0d13">La chaleur vide le msid : les cours se déplacent dans un petit</text>
+<text x="198" y="738" font-family="Source Serif 4" font-size="20" fill="#2a0d13">sanctuaire.</text>
+<text x="980" y="712" font-family="Jost" font-size="16" letter-spacing="2" fill="#a8842c">II</text>
+<text x="1028" y="712" font-family="Source Serif 4" font-size="20" fill="#2a0d13">Le père emmène sa famille au souk des bijoutiers.</text>
+<text x="150" y="804" font-family="Jost" font-size="16" letter-spacing="2" fill="#a8842c">III</text>
+<text x="198" y="804" font-family="Source Serif 4" font-size="20" fill="#2a0d13">Une bagarre éclate avec un dellal : le père rentre le visage</text>
+<text x="198" y="830" font-family="Source Serif 4" font-size="20" fill="#2a0d13">ensanglanté.</text>
+<text x="980" y="804" font-family="Jost" font-size="16" letter-spacing="2" fill="#a8842c">IV</text>
+<text x="1028" y="804" font-family="Source Serif 4" font-size="20" fill="#2a0d13">Lalla Zoubida refuse les bracelets, qu'elle croit maléfiques.</text>
+<line x1="150" y1="886" x2="150" y2="940" stroke="#a8842c" stroke-width="2.4"/>
+<text x="178" y="906" font-family="Jost" font-size="14" letter-spacing="4" fill="#a8842c">À RETENIR</text>
+<text x="178" y="934" font-family="Cormorant Garamond Light" font-style="italic" font-size="24" fill="#5e1224">La superstition et la rumeur aggravent une situation déjà fragile.</text>
+<line x1="120" y1="992" x2="1800" y2="992" stroke="#2a0d13" stroke-width="0.7" opacity="0.22"/>
+<text x="120" y="1010" font-family="Jost" font-size="13" letter-spacing="1.6" fill="#4d443a">FAIT · S2, S4, S6 · D1 : quelques fiches placent l'incident au chapitre VII ; S2, S4, S6 et le texte le situent au VIII.</text>
 <rect width="1920" height="1080" filter="url(#grainFin)" opacity="0.5"/>
 </svg>

@@ -31,6 +31,9 @@ const planches = [
   ["ouverture-boite.png", "ouverture"],
   ["chapitre-bracelets.png", "chapitre"],
   ["conclusion-lumiere.png", "conclusion"],
+  // archétypes de composition
+  ["chapitre-lampe.png", "lampe"],
+  ["visiteuses.png", "visiteuses"],
 ];
 
 // Détecte le filet doré de la planche et renvoie la boîte à conserver.

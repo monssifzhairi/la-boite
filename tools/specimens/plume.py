@@ -93,6 +93,11 @@ def entete(defs=""):
     <feColorMatrix type="saturate" values="0"/>
     <feComponentTransfer><feFuncA type="linear" slope="0.042"/></feComponentTransfer>
   </filter>
+  <linearGradient id="voileTexte" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#f2e8d4" stop-opacity="0.94"/>
+    <stop offset="72%" stop-color="#f2e8d4" stop-opacity="0.86"/>
+    <stop offset="100%" stop-color="#f2e8d4" stop-opacity="0"/>
+  </linearGradient>
   <filter id="ombrePlanche" x="-8%" y="-8%" width="116%" height="116%">
     <feGaussianBlur stdDeviation="10"/>
   </filter>
