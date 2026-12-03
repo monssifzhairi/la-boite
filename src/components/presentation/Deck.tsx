@@ -6,7 +6,25 @@ import { DECK } from "@/content/presentation/storyline";
 import SlideView from "./SlideView";
 import ProgressRail from "./ProgressRail";
 import Overview from "./Overview";
-import QuizClasse from "./QuizClasse";
+import dynamic from "next/dynamic";
+
+/**
+ * Le quiz n'est livré qu'à l'approche de la diapositive 24 : les corrigés ne
+ * figurent pas dans le bundle initial de la projection. Le préchargement est
+ * déclenché à la diapositive précédente, et un état d'attente sobre couvre le
+ * temps de chargement pour ne jamais projeter un écran vide.
+ */
+const QuizClasse = dynamic(() => import("./QuizClasse"), {
+  ssr: false,
+  loading: () => (
+    <div className="flex w-full flex-col items-center justify-center text-center">
+      <p className="font-ui text-base tracking-[0.3em] text-or-profond uppercase">
+        Quiz de la classe
+      </p>
+      <p className="mt-4 font-body text-2xl text-encre-doux">Préparation des questions…</p>
+    </div>
+  ),
+});
 import { cx } from "@/lib/format";
 
 const STORAGE_KEY = "bam-presentation-index";
@@ -165,6 +183,16 @@ export default function Deck({ initialGarde = true }: DeckProps) {
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [aller, aide, basculerPleinEcran, garde, noir, overview, ouvrirNotes, precedent, suivant, slides, total]);
+
+  // Précharge le quiz une diapositive avant, pour que la 24 s'affiche
+  // instantanément en projection (le corrigé reste hors du bundle initial).
+  useEffect(() => {
+    const indexQuiz = slides.findIndex((s) => s.type === "quiz");
+    if (indexQuiz === -1) return;
+    if (index === indexQuiz - 1 || index === indexQuiz) {
+      void import("./QuizClasse");
+    }
+  }, [index, slides]);
 
   // Diffuse la diapositive courante à la fenêtre présentateur.
   useEffect(() => {

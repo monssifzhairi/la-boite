@@ -40,7 +40,7 @@ function SlideContenuView({ slide }: { slide: Extract<Slide, { type: "contenu" }
           {slide.titre}
         </h2>
         {slide.chapeau ? (
-          <p className="mt-5 max-w-3xl font-body text-2xl leading-snug text-encre-doux lg:text-3xl">
+          <p className="mt-5 max-w-3xl font-body text-[1.7rem] leading-snug text-encre-doux lg:text-[1.9rem]">
             {slide.chapeau}
           </p>
         ) : null}
@@ -56,7 +56,7 @@ function SlideContenuView({ slide }: { slide: Extract<Slide, { type: "contenu" }
                 point.interpretation ? "bg-or-profond/70" : "bg-bordeaux"
               )}
             />
-            <span className="font-body text-2xl leading-snug text-encre lg:text-[1.75rem]">
+            <span className="font-body text-[1.75rem] leading-snug text-encre lg:text-[2rem]">
               {point.texte}
             </span>
           </li>
@@ -73,27 +73,27 @@ function SlideContenuView({ slide }: { slide: Extract<Slide, { type: "contenu" }
 /* -------------------------------------------------------------------- */
 function SlideChapitreView({ slide }: { slide: Extract<Slide, { type: "chapitre" }> }) {
   return (
-    <article className="flex w-full max-w-6xl flex-col justify-center py-4">
+    <article className="flex w-full max-w-7xl flex-col justify-center py-4">
       <header>
         <div className="flex flex-wrap items-center gap-3">
-          <span className="rounded-sm bg-bordeaux px-3 py-1 font-ui text-sm font-medium tracking-[0.2em] text-ivoire uppercase">
+          <span className="rounded-sm bg-bordeaux px-3 py-1 font-ui text-base font-medium tracking-[0.2em] text-ivoire uppercase">
             Chapitre {toRoman(slide.chapitre)}
           </span>
           <span className="font-ui text-sm tracking-[0.2em] text-encre-doux uppercase">
             {slide.sousTitre}
           </span>
         </div>
-        <h2 className="mt-4 font-display text-4xl leading-tight font-bold text-bordeaux lg:text-5xl">
+        <h2 className="mt-3 font-display text-4xl leading-tight font-bold text-bordeaux lg:text-5xl">
           {slide.titre.replace(/^Chapitre [IVX]+ — /, "")}
         </h2>
         {slide.chapeau ? (
-          <p className="mt-3 max-w-4xl font-body text-xl leading-snug text-encre-doux lg:text-2xl">
+          <p className="mt-3 max-w-4xl font-body text-[1.45rem] leading-snug text-encre-doux lg:text-[1.6rem]">
             {slide.chapeau}
           </p>
         ) : null}
       </header>
 
-      <div className="mt-6 grid flex-1 gap-6 lg:grid-cols-[1.55fr_1fr]">
+      <div className="mt-6 grid flex-1 gap-6 lg:grid-cols-[2fr_1fr]">
         <section aria-labelledby={`ev-${slide.id}`}>
           <h3
             id={`ev-${slide.id}`}
@@ -101,7 +101,7 @@ function SlideChapitreView({ slide }: { slide: Extract<Slide, { type: "chapitre"
           >
             Ce qui se passe
           </h3>
-          <ol className="mt-3 space-y-2.5">
+          <ol data-chapitre-evenements className="mt-3 space-y-2.5">
             {slide.evenements.map((ev, i) => (
               <li key={i} className="flex items-start gap-3">
                 <span
@@ -110,7 +110,7 @@ function SlideChapitreView({ slide }: { slide: Extract<Slide, { type: "chapitre"
                 >
                   {i + 1}.
                 </span>
-                <span className="font-body text-lg leading-snug text-encre lg:text-xl">{ev}</span>
+                <span className="font-body text-[1.7rem] leading-snug text-encre lg:text-[2.2rem]">{ev}</span>
               </li>
             ))}
           </ol>
@@ -121,7 +121,7 @@ function SlideChapitreView({ slide }: { slide: Extract<Slide, { type: "chapitre"
             <h3 className="font-ui text-xs font-medium tracking-[0.25em] text-or-profond uppercase">
               Personnages
             </h3>
-            <p className="mt-2 font-body text-base leading-snug text-encre-doux">
+            <p className="mt-2 font-body text-[1.35rem] leading-snug text-encre-doux">
               {slide.personnages.join(" · ")}
             </p>
           </div>
@@ -129,7 +129,7 @@ function SlideChapitreView({ slide }: { slide: Extract<Slide, { type: "chapitre"
             <h3 className="font-ui text-xs font-medium tracking-[0.25em] text-bordeaux uppercase">
               À retenir
             </h3>
-            <p className="mt-2 font-body text-base leading-snug text-encre">{slide.portee}</p>
+            <p className="mt-2 font-body text-[1.35rem] leading-snug text-encre">{slide.portee}</p>
           </div>
         </aside>
       </div>

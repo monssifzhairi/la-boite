@@ -118,19 +118,55 @@
     background: var(--color-ivoire);
   }
 
-  .presentation-root main {
-    overflow: hidden;
-  }
-
-  /* Typographie calibrée pour un vidéoprojecteur : corps de texte généreux. */
+  /*
+    Typographie de projection, mise à l'échelle sur la hauteur de l'écran.
+    Sur un vidéoprojecteur 1080p, la racine vaut environ 20 px : le corps des
+    points (1.7 rem) atteint 34 px, au-dessus du seuil de lisibilité de 32 px.
+    Sur un écran plus bas, la racine descend pour que la diapositive tienne
+    sans défilement.
+  */
   .presentation-root {
-    font-size: 18px;
+    font-size: clamp(17px, 2.1vh, 24px);
   }
 
-  @media (min-width: 1280px) {
+  @media (min-width: 1280px) and (min-height: 900px) {
     .presentation-root {
-      font-size: 20px;
+      font-size: clamp(20px, 2.3vh, 26px);
     }
+  }
+
+  /*
+    En projection, une diapositive tient dans l'écran : pas de défilement.
+    En dessous de 1024 px (téléphone, tablette en portrait), le contenu passe
+    en colonne unique : on autorise le défilement vertical pour ne rien tronquer.
+  */
+  .presentation-root main {
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  @media (min-width: 1024px) {
+    .presentation-root main {
+      overflow-y: hidden;
+    }
+  }
+
+  /* Écrans bas (portables de salle, 768–820 px utiles) : le bloc des chapitres
+     est le plus dense, on resserre légèrement sa typographie plutôt que de
+     tronquer un événement. */
+  @media (max-height: 820px) {
+    .presentation-root [data-chapitre-evenements] {
+      font-size: 0.9em;
+    }
+  }
+
+  /*
+    Filet de sécurité pour les résolutions non calculées (ultrawide, zoom
+    navigateur à 150 %, écran 4:3 ancien) : la diapositive tient dans la
+    hauteur disponible, quitte à réduire légèrement l'ensemble.
+  */
+  .presentation-root [data-slide] {
+    max-height: 100%;
   }
 }
 

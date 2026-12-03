@@ -223,10 +223,10 @@ export const SLIDES: Slide[] = [
     sousTitre: "Dar Chouafa et la naissance d'un refuge",
     chapeau: "Le livre s'ouvre sur la solitude d'un enfant et sur les habitants d'une maison.",
     evenements: [
-      "Sidi Mohammed, six ans, vit au deuxième étage de Dar Chouafa avec ses parents.",
-      "Il se sent seul et passe du temps avec les objets de sa boîte.",
-      "Après le bain maure, Lalla Zoubida et Rahma se disputent.",
-      "Le msid et le fqih font leur apparition dans son quotidien.",
+      "Sidi Mohammed, six ans, vit au deuxième étage de Dar Chouafa.",
+      "Il se sent seul et passe du temps avec sa boîte.",
+      "Après le bain maure, sa mère et Rahma se disputent.",
+      "Le msid et le fqih entrent dans son quotidien.",
     ],
     personnages: ["Sidi Mohammed", "Lalla Zoubida", "Maâlem Abdeslam", "Rahma", "Lalla Kenza"],
     portee:
@@ -274,7 +274,7 @@ export const SLIDES: Slide[] = [
     numero: 9,
     partie: "Les douze chapitres",
     type: "chapitre",
-    titre: "Chapitre III — La lampe et l'enfant perdue",
+    titre: "Chapitre III — La lampe et la disparition",
     chapitre: 3,
     sousTitre: "La peur, puis le repas des pauvres",
     chapeau: "La disparition de Zineb fait basculer la maisonnée, avant un dénouement heureux.",
@@ -337,14 +337,13 @@ export const SLIDES: Slide[] = [
     sousTitre: "Une scène qui hante l'enfant",
     chapeau: "La mort d'un homme du quartier marque durablement l'imagination de l'enfant.",
     evenements: [
-      "Les malheurs de Lalla Aïcha continuent d'occuper les conversations.",
       "Le coiffeur Sidi Mohammed Ben Tahar meurt.",
-      "L'enfant assiste à la scène et en garde des cauchemars.",
+      "L'enfant assiste à la scène ; elle nourrit ses cauchemars.",
       "Une chaînette offerte par sa mère est volée par le chat de Zineb.",
     ],
-    personnages: ["Sidi Mohammed", "Lalla Zoubida", "Zineb", "Lalla Aïcha"],
+    personnages: ["Sidi Mohammed", "Lalla Zoubida", "Zineb"],
     portee:
-      "Le roman ne cache rien à l'enfant : la mort entre dans son imaginaire et nourrit ses terreurs.",
+      "Le roman ne cache rien à l'enfant : la mort entre dans son imaginaire.",
     ancrage: {
       nature: "fait",
       sources: ["S2", "S4"],
@@ -589,7 +588,7 @@ export const SLIDES: Slide[] = [
     points: [
       { texte: "Situation initiale : la solitude et la vie de Dar Chouafa." },
       { texte: "Élément perturbateur : la ruine du père et son départ." },
-      { texte: "Péripéties : la maladie, la découverte de la boîte partie prenante de la vie de l'enfant, les nouvelles du père et les intrigues du quartier.", interpretation: true },
+      { texte: "Péripéties : la maladie, la sortie au souk, la ruine, le départ du père." },
       { texte: "Dénouement : le retour du père et la boîte rouverte." },
       { texte: "Durée : environ neuf mois, sur trois saisons (hiver, printemps, été).", interpretation: true },
     ],
@@ -759,7 +758,7 @@ export const SLIDES: Slide[] = [
     titre: "Une boîte qu'on ne referme jamais",
     lignes: [
       "Un enfant de six ans, une ville, neuf mois.",
-      "La boîte ne remplace pas le monde : elle apprend à le supporter.",
+      "La boîte ne remplace pas le monde : elle le rend habitable.",
       "La Boîte à Merveilles, roman d'Ahmed Sefrioui, 1954.",
     ],
     note: {
