@@ -4,6 +4,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import Badge from "@/components/Badge";
 import Ornament from "@/components/Ornament";
 import {
+  BILAN_LIENS,
   CHAPTER_TRACE,
   EDITION_REFERENCE,
   INCERTITUDES,
@@ -116,8 +117,11 @@ export default function AProposPage() {
             Registre des sources
           </h2>
           <p className="texte-long mt-4 text-encre-doux">
-            Dix-huit références vérifiées le 3 décembre 2026. Chaque fait publié sur le site
-            peut être rattaché à ces sources.
+            {BILAN_LIENS.total} références, toutes ouvertes et vérifiées le{" "}
+            {BILAN_LIENS.verifiesLe} : {BILAN_LIENS.libres} sont consultables librement et{" "}
+            {BILAN_LIENS.restreints} demandent un compte ou une vérification anti-robot,
+            signalé dans la colonne « Accès ». Le libellé « Session Google » indique un
+            contenu hébergé sur Google Sites, qui demande parfois une session Google.
           </p>
           <div className={tableWrapper}>
             <table className={tableClass}>
@@ -134,6 +138,9 @@ export default function AProposPage() {
                   </th>
                   <th scope="col" className={thClass}>
                     Usage
+                  </th>
+                  <th scope="col" className={thClass}>
+                    Accès
                   </th>
                 </tr>
               </thead>
@@ -155,6 +162,11 @@ export default function AProposPage() {
                     </td>
                     <td className={tdClass}>{source.type}</td>
                     <td className={tdClass}>{source.note}</td>
+                    <td className={tdClass}>
+                      <span className="whitespace-nowrap font-ui text-xs text-encre-doux">
+                        {source.acces}
+                      </span>
+                    </td>
                   </tr>
                 ))}
               </tbody>
