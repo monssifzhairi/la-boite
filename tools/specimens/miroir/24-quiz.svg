@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#f7f1e3"/>
+
+<text x="76.0" y="210.0" font-family="ui500" font-size="11.0" font-weight="400" fill="#7d6314" text-anchor="start" letter-spacing="2.6">QUIZ DE LA CLASSE</text>
+<text x="76.0" y="258.0" font-family="display700" font-size="52.0" font-weight="400" fill="#5e1224" text-anchor="start" letter-spacing="0">Huit questions pour la classe</text>
+<rect x="76" y="314" width="220" height="1.4" fill="#c9a227"/>
+<rect x="76" y="318" width="150" height="1" fill="#c9a227" opacity="0.5"/>
+<text x="76.0" y="354.0" font-family="display600" font-size="21.0" font-weight="400" fill="#4d443a" text-anchor="start" font-style="italic" letter-spacing="0">Une question à la fois. La réponse n'apparaît qu'après validation, pour laisser le temps de réfléchir.</text>
+<text x="76.0" y="990.0" font-family="ui" font-size="13.0" font-weight="400" fill="#4d443a" text-anchor="start" letter-spacing="0">Question 1 sur 8  ·  la réponse n'apparaît qu'après validation</text>
+<text x="1844.0" y="1052.0" font-family="ui" font-size="15.0" font-weight="400" fill="#4d443a" text-anchor="end" letter-spacing="1.5">24 / 25</text>
+</svg>

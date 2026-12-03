@@ -27,13 +27,26 @@ const PLANCHE = { r: 246, g: 238, b: 218 }; // papier de la gravure générée
 const LARGEUR = 1760; // 2x l'affichage maximal (880 px)
 const FONDU = 26; // px de fondu de bord
 
+// nom de fichier source -> nom de sortie (= nom de la planche dans le deck)
 const planches = [
   ["ouverture-boite.png", "ouverture"],
   ["chapitre-bracelets.png", "chapitre"],
   ["conclusion-lumiere.png", "conclusion"],
-  // archétypes de composition
+  // archétypes validés
   ["chapitre-lampe.png", "lampe"],
   ["visiteuses.png", "visiteuses"],
+  // jeu des 25 diapositives
+  ["s02-tresors.png", "s02-tresors"],
+  ["s03-sefrioui.png", "s03-sefrioui"],
+  ["s04-grain-de-vie.png", "s04-grain-de-vie"],
+  ["s05-protectorat.png", "s05-protectorat"],
+  ["s06-dar-chouafa.png", "s06-dar-chouafa"],
+  ["s07-dar-chouafa-nuit.png", "s07-dar-chouafa-nuit"],
+  ["s08-sanctuaire.png", "s08-sanctuaire"],
+  ["s09-lampe.png", "s09-lampe"],
+  ["s10-desapparition.png", "s10-desapparition"],
+  // recadrages pour la composition en bandeau
+  ["chapitre-lampe.png", "lampe-bandeau", { crop: [0, 0.55, 1.0, 0.315] }],
 ];
 
 // Détecte le filet doré de la planche et renvoie la boîte à conserver.
@@ -72,11 +85,23 @@ async function sans_filet(chemin) {
 
 const lisse = (t) => t * t * (3 - 2 * t); // smoothstep
 
-for (const [fichier, nom] of planches) {
+for (const [fichier, nom, options = {}] of planches) {
   const boite = await sans_filet(path.join(SRC, fichier));
 
-  const { data, info } = await sharp(path.join(SRC, fichier))
-    .extract(boite)
+  let base = sharp(path.join(SRC, fichier)).extract(boite);
+  if (options.crop) {
+    const [cx, cy, cw, ch] = options.crop;
+    base = sharp(path.join(SRC, fichier))
+      .extract(boite)
+      .extract({
+        left: Math.round(boite.width * cx),
+        top: Math.round(boite.height * cy),
+        width: Math.round(boite.width * cw),
+        height: Math.round(boite.height * ch),
+      });
+  }
+  // align "bas" : on garde une image haute et on letra le recadrage final
+  const { data, info } = await base
     .resize({ width: LARGEUR, kernel: "lanczos3" })
     .flatten({ background: PLANCHE })
     .removeAlpha()

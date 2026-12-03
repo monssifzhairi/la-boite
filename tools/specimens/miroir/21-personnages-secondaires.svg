@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#f7f1e3"/>
+
+<text x="76.0" y="150.0" font-family="ui500" font-size="11.0" font-weight="400" fill="#7d6314" text-anchor="start" letter-spacing="2.6">PERSONNAGES ET RELATIONS</text>
+
+<text x="76.0" y="184.0" font-family="display700" font-size="44.0" font-weight="400" fill="#5e1224" text-anchor="start" letter-spacing="0">Le quartier, un second cercle</text>
+<rect x="76" y="206.0" width="220" height="1.4" fill="#c9a227"/>
+<rect x="76" y="210.0" width="150" height="1" fill="#c9a227" opacity="0.5"/>
+<text x="76.0" y="230.0" font-family="display600" font-size="29.0" font-weight="400" fill="#5e1224" text-anchor="start" font-style="italic" letter-spacing="0">Voisins, amie et maître d'école forment le réseau du roman.</text>
+<rect x="76.0" y="275.0" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 280.0)"/>
+<text x="102.0" y="288.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Lalla Kenza : la voyante du rez-de-chaussée.</text>
+<rect x="980.0" y="275.0" width="10" height="10" fill="#5e1224" transform="rotate(45 985.0 280.0)"/>
+<text x="1006.0" y="288.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Driss El Aouad, Rahma et Zineb : la famille du premier étage.</text>
+<rect x="76.0" y="323.0" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 328.0)"/>
+<text x="102.0" y="336.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Fatma Bziouya et Allal : les voisins du deuxième étage.</text>
+<rect x="980.0" y="323.0" width="10" height="10" fill="#5e1224" transform="rotate(45 985.0 328.0)"/>
+<text x="1006.0" y="336.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Lalla Aïcha : l'amie et ancienne voisine de la mère.</text>
+<rect x="76.0" y="371.0" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 376.0)"/>
+<text x="102.0" y="384.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Le fqih : le maître du msid, sévère et craint.</text>
+<line x1="76" y1="1006" x2="1844" y2="1006" stroke="#d9cdb2" stroke-width="1"/>
+<rect x="76" y="1019" width="52" height="14" fill="#1e4d3b"/>
+<text x="81.0" y="1029.0" font-family="ui500" font-size="8.5" font-weight="400" fill="#f7f1e3" text-anchor="start" letter-spacing="1.2">Fait</text>
+<text x="156.0" y="1029.0" font-family="ui" font-size="9.5" font-weight="400" fill="#4d443a" text-anchor="start" letter-spacing="0">Sources : S2, S4</text>
+<text x="1844.0" y="1052.0" font-family="ui" font-size="15.0" font-weight="400" fill="#4d443a" text-anchor="end" letter-spacing="1.5">21 / 25</text>
+</svg>

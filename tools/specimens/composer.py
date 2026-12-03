@@ -31,7 +31,7 @@ def image_base64(nom):
     return None
 
 
-def planche(nom, x, y, w, h, ancre="xMidYMid", filet=True):
+def planche(nom, x, y, w, h, ancre="xMidYMid", filet=True, ajuster="slice"):
     """
     Pose l'illustration comme une planche d'imprimerie : le papier de la
     gravure a été accordé à celui de la page en amont (preparer_art.mjs),
@@ -40,7 +40,7 @@ def planche(nom, x, y, w, h, ancre="xMidYMid", filet=True):
     image_base64(nom)
     out = [
         f'<image x="{x}" y="{y}" width="{w}" height="{h}" '
-        f'href="_planche_{nom}" preserveAspectRatio="{ancre} slice"/>'
+        f'href="_planche_{nom}" preserveAspectRatio="{ancre} {ajuster}"/>'
     ]
     if filet:
         out += [
@@ -71,7 +71,7 @@ def ouverture():
 
     # --- typographie, à gauche
     s.append(bande_zellige(150, 150, 620, 22, 38))
-    s.append(surtitre(150, 268, "MODE PRÉSENTATION · 1954", 18, 8))
+    s.append(surtitre(150, 250, "MODE PRÉSENTATION · 1954", 18, 8))
     s.append(
         f'<text x="144" y="424" font-family="Cormorant Garamond Light" font-weight="700" '
         f'font-size="126" fill="{ENCRE}">La Boîte</text>'
@@ -119,7 +119,7 @@ def chapitre_viii():
     s.append(pagination(14, "XIV"))
 
     # --- titre en haut, sur toute la largeur
-    s.append(surtitre(150, 190, "CHAPITRE VIII", 16, 7))
+    s.append(surtitre(150, 172, "CHAPITRE VIII", 16, 7))
     for i, l in enumerate(["Les bracelets et la bagarre"]):
         exiger_largeur(l, 78, 900, "display", nom="titre ch. VIII")
         s.append(f'<text x="144" y="{276 + i*74}" font-family="Cormorant Garamond Light" '

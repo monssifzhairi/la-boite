@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#f7f1e3"/>
+
+<image x="1000.0" y="280.0" width="844.0" height="540" href="_planche_s02-tresors.jpg" preserveAspectRatio="xMidYMid slice"/>
+<rect x="1000.0" y="280.0" width="844.0" height="540" fill="none" stroke="#17120e" stroke-width="1" opacity="0.55"/>
+<rect x="1005.0" y="285.0" width="834.0" height="530" fill="none" stroke="#17120e" stroke-width="0.6" opacity="0.3"/>
+<text x="1000.0" y="840.0" font-family="display600" font-size="15.5" font-weight="400" fill="#4d443a" text-anchor="start" font-style="italic" letter-spacing="0">Planche 02 — Les riens d'une boîte : billes, anneau de cuivre, boutons, verre bleu.</text>
+<text x="76.0" y="200.0" font-family="ui500" font-size="11.0" font-weight="400" fill="#7d6314" text-anchor="start" letter-spacing="2.6">OUVERTURE</text>
+
+<text x="76.0" y="234.0" font-family="display700" font-size="58.0" font-weight="400" fill="#5e1224" text-anchor="start" letter-spacing="0">Une boîte, des riens, un trésor</text>
+<rect x="76" y="263.0" width="220" height="1.4" fill="#c9a227"/>
+<rect x="76" y="267.0" width="150" height="1" fill="#c9a227" opacity="0.5"/>
+<text x="76.0" y="287.0" font-family="display600" font-size="29.0" font-weight="400" fill="#5e1224" text-anchor="start" font-style="italic" letter-spacing="0">Le narrateur garde dans une boîte des objets sans valeur marchande. Pour</text>
+<text x="76.0" y="321.0" font-family="display600" font-size="29.0" font-weight="400" fill="#5e1224" text-anchor="start" font-style="italic" letter-spacing="0">lui, ce sont des merveilles.</text>
+<rect x="76.0" y="370.0" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 375.0)"/>
+<text x="102.0" y="383.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Boules de verre, anneaux de</text>
+<text x="102.0" y="419.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">cuivre, cadenas sans clef,</text>
+<text x="102.0" y="455.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">boutons.</text>
+<rect x="518.0" y="370.0" width="10" height="10" fill="#5e1224" transform="rotate(45 523.0 375.0)"/>
+<text x="544.0" y="383.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Des objets ordinaires,</text>
+<text x="544.0" y="419.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">ramassés au fil des jours.</text>
+<rect x="518.0" y="454.0" width="10" height="10" fill="#5e1224" transform="rotate(45 523.0 459.0)"/>
+<text x="544.0" y="467.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">La boîte console l'enfant de</text>
+<text x="544.0" y="503.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">sa solitude.</text>
+<rect x="76.0" y="490.0" width="10" height="10" fill="#7d6314" transform="rotate(45 81.0 495.0)"/>
+<text x="102.0" y="503.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Elle transforme le réel en</text>
+<text x="102.0" y="539.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">monde imaginé : c'est déjà</text>
+<text x="102.0" y="575.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">tout le roman.</text>
+<line x1="76" y1="1006" x2="920.0" y2="1006" stroke="#d9cdb2" stroke-width="1"/>
+<rect x="76" y="1019" width="52" height="14" fill="#1e4d3b"/>
+<text x="81.0" y="1029.0" font-family="ui500" font-size="8.5" font-weight="400" fill="#f7f1e3" text-anchor="start" letter-spacing="1.2">Fait</text>
+<text x="156.0" y="1029.0" font-family="ui" font-size="9.5" font-weight="400" fill="#4d443a" text-anchor="start" letter-spacing="0">Sources : S6, S10</text>
+<text x="156.0" y="1042.0" font-family="ui" font-size="9.5" font-weight="400" fill="#4d443a" text-anchor="start" font-style="italic" letter-spacing="0">Liste des objets donnée par les analyses (S6) : seule l'édition imprimée permettrait de la citer exhaustivement.</text>
+<text x="1844.0" y="1052.0" font-family="ui" font-size="15.0" font-weight="400" fill="#4d443a" text-anchor="end" letter-spacing="1.5">02 / 25</text>
+</svg>
