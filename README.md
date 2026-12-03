@@ -26,10 +26,26 @@ npm run lint    # ESLint
 npm run typecheck # TypeScript strict
 ```
 
+## Site en ligne
+
+<https://la-boite-a-merveilles.vercel.app>
+
 ## Documentation
 
 - `docs/PHASE-0-REPORT.md` — rapport de Phase 0 (recherche, architecture, design system)
+- `docs/PHASE-1-REPORT.md` — rapport de Phase 1 (fondation, vérifications, déploiement)
+- `docs/SOURCES-VERIFICATION.md` — test réel des 18 liens de sources (03/12/2026)
 - `src/content/sources.ts` — registre des sources littéraires vérifiées
+- `scripts/audit-deploiement.mjs` — audit automatisé du déploiement (96 vérifications)
+
+## Vérifications
+
+```bash
+npm run typecheck                    # TypeScript strict
+npm run lint                         # ESLint
+npm run build                        # build de production
+node scripts/audit-deploiement.mjs   # audit du site déployé
+```
 
 Tous les contenus sont en français. Aucun passage du roman n'est reproduit :
 résumés et analyses sont des textes originaux.
