@@ -62,7 +62,6 @@ function racinePour(hauteur, largeur) {
 }
 
 const CORPS_LG = 1.6; // lg:text-[1.6rem] — corps des points en projection
-const CORPS_SM = 1.4; // text-[1.4rem] brut
 const EVT_LG = 1.3; // lg:text-[1.3rem] — événements de chapitre
 
 verifier(
