@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+  <filter id="fibre">
+    <feTurbulence type="fractalNoise" baseFrequency="0.013 0.48" numOctaves="3" seed="9"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.042"/></feComponentTransfer>
+  </filter>
+  <filter id="ombrePlanche" x="-8%" y="-8%" width="116%" height="116%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+  <filter id="grainFin">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.035"/></feComponentTransfer>
+  </filter>
+  <filter id="tache"><feGaussianBlur stdDeviation="26"/></filter>
+  <radialGradient id="vignette" cx="50%" cy="46%" r="74%">
+    <stop offset="58%" stop-color="#000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#8a6a3c" stop-opacity="0.15"/>
+  </radialGradient>
+  <linearGradient id="gouttiere" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#8a6a3c" stop-opacity="0"/>
+    <stop offset="42%" stop-color="#8a6a3c" stop-opacity="0.16"/>
+    <stop offset="58%" stop-color="#8a6a3c" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#8a6a3c" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="raccord" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#f2e8d4" stop-opacity="1"/>
+    <stop offset="100%" stop-color="#f2e8d4" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="raccordBas" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#f2e8d4" stop-opacity="1"/>
+    <stop offset="100%" stop-color="#f2e8d4" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="raccordHaut" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f2e8d4" stop-opacity="1"/>
+    <stop offset="100%" stop-color="#f2e8d4" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="lueurOr" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#f0d78a" stop-opacity="0.9"/>
+    <stop offset="60%" stop-color="#efcf7d" stop-opacity="0.26"/>
+    <stop offset="100%" stop-color="#efcf7d" stop-opacity="0"/>
+  </radialGradient>
+  
+</defs>
+<rect width="1920" height="1080" fill="#f2e8d4"/>
+<rect width="1920" height="1080" filter="url(#fibre)" opacity="0.8"/>
+<circle cx="300" cy="900" r="150" fill="#a8842c" opacity="0.09" filter="url(#tache)"/>
+<circle cx="1650" cy="170" r="190" fill="#a8842c" opacity="0.07" filter="url(#tache)"/>
+<circle cx="980" cy="1010" r="220" fill="#a8842c" opacity="0.06" filter="url(#tache)"/>
+<circle cx="110" cy="110" r="120" fill="#a8842c" opacity="0.08" filter="url(#tache)"/>
+<rect width="1920" height="1080" fill="url(#vignette)"/>
+<path d="M 76 50 H 1090 M 1920 50 H 1844" fill="none" stroke="#2a0d13" stroke-width="2.2" opacity="0.7"/>
+<path d="M 88 62 H 1078 M 1932 62 H 1832" fill="none" stroke="#2a0d13" stroke-width="0.9" opacity="0.45"/>
+<path d="M 76 50 V 1030 H 1844 V 50" fill="none" stroke="#2a0d13" stroke-width="2.2" opacity="0.7"/>
+<path d="M 88 62 V 1018 H 1832 V 62" fill="none" stroke="#2a0d13" stroke-width="0.9" opacity="0.45"/>
+<g transform="translate(76 50)" stroke="#a8842c" stroke-width="1.5" fill="#f2e8d4"><rect x="-10" y="-10" width="20" height="20"/><rect x="-10" y="-10" width="20" height="20" transform="rotate(45)"/></g>
+<g transform="translate(1844 50)" stroke="#a8842c" stroke-width="1.5" fill="#f2e8d4"><rect x="-10" y="-10" width="20" height="20"/><rect x="-10" y="-10" width="20" height="20" transform="rotate(45)"/></g>
+<g transform="translate(76 1030)" stroke="#a8842c" stroke-width="1.5" fill="#f2e8d4"><rect x="-10" y="-10" width="20" height="20"/><rect x="-10" y="-10" width="20" height="20" transform="rotate(45)"/></g>
+<g transform="translate(1844 1030)" stroke="#a8842c" stroke-width="1.5" fill="#f2e8d4"><rect x="-10" y="-10" width="20" height="20"/><rect x="-10" y="-10" width="20" height="20" transform="rotate(45)"/></g>
+<text x="118" y="112" font-family="Jost" font-size="17" letter-spacing="3" fill="#a8842c">I</text><text x="1810" y="1012" text-anchor="end" font-family="Jost" font-size="16" letter-spacing="5" fill="#4d443a">01 / 25</text>
+<image x="890" y="208" width="916" height="485" href="_planche_ouverture.jpg" preserveAspectRatio="xMaxYMid slice"/>
+<rect x="890" y="208" width="916" height="485" fill="none" stroke="#2a0d13" stroke-width="1.3" opacity="0.62"/>
+<rect x="897" y="215" width="902" height="471" fill="none" stroke="#2a0d13" stroke-width="0.55" opacity="0.34"/>
+<line x1="150" y1="150" x2="770" y2="150" stroke="#3a1a1f" stroke-width="1.4"/>
+<line x1="150" y1="172" x2="770" y2="172" stroke="#3a1a1f" stroke-width="1.4"/>
+<g stroke="#3a1a1f" stroke-width="1.1" fill="none" opacity="0.85">
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(169.0 161.0) rotate(0)"/>
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(169.0 161.0) rotate(45)"/>
+</g>
+<path d="M 188.0 153.5 l 6.0 7.5 l -6.0 7.5 l -6.0 -7.5 Z" fill="none" stroke="#a8842c" stroke-width="0.9" opacity="0.8"/>
+<g stroke="#3a1a1f" stroke-width="1.1" fill="none" opacity="0.85">
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(207.0 161.0) rotate(0)"/>
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(207.0 161.0) rotate(45)"/>
+</g>
+<path d="M 226.0 153.5 l 6.0 7.5 l -6.0 7.5 l -6.0 -7.5 Z" fill="none" stroke="#a8842c" stroke-width="0.9" opacity="0.8"/>
+<g stroke="#3a1a1f" stroke-width="1.1" fill="none" opacity="0.85">
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(245.0 161.0) rotate(0)"/>
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(245.0 161.0) rotate(45)"/>
+</g>
+<path d="M 264.0 153.5 l 6.0 7.5 l -6.0 7.5 l -6.0 -7.5 Z" fill="none" stroke="#a8842c" stroke-width="0.9" opacity="0.8"/>
+<g stroke="#3a1a1f" stroke-width="1.1" fill="none" opacity="0.85">
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(283.0 161.0) rotate(0)"/>
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(283.0 161.0) rotate(45)"/>
+</g>
+<path d="M 302.0 153.5 l 6.0 7.5 l -6.0 7.5 l -6.0 -7.5 Z" fill="none" stroke="#a8842c" stroke-width="0.9" opacity="0.8"/>
+<g stroke="#3a1a1f" stroke-width="1.1" fill="none" opacity="0.85">
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(321.0 161.0) rotate(0)"/>
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(321.0 161.0) rotate(45)"/>
+</g>
+<path d="M 340.0 153.5 l 6.0 7.5 l -6.0 7.5 l -6.0 -7.5 Z" fill="none" stroke="#a8842c" stroke-width="0.9" opacity="0.8"/>
+<g stroke="#3a1a1f" stroke-width="1.1" fill="none" opacity="0.85">
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(359.0 161.0) rotate(0)"/>
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(359.0 161.0) rotate(45)"/>
+</g>
+<path d="M 378.0 153.5 l 6.0 7.5 l -6.0 7.5 l -6.0 -7.5 Z" fill="none" stroke="#a8842c" stroke-width="0.9" opacity="0.8"/>
+<g stroke="#3a1a1f" stroke-width="1.1" fill="none" opacity="0.85">
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(397.0 161.0) rotate(0)"/>
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(397.0 161.0) rotate(45)"/>
+</g>
+<path d="M 416.0 153.5 l 6.0 7.5 l -6.0 7.5 l -6.0 -7.5 Z" fill="none" stroke="#a8842c" stroke-width="0.9" opacity="0.8"/>
+<g stroke="#3a1a1f" stroke-width="1.1" fill="none" opacity="0.85">
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(435.0 161.0) rotate(0)"/>
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(435.0 161.0) rotate(45)"/>
+</g>
+<path d="M 454.0 153.5 l 6.0 7.5 l -6.0 7.5 l -6.0 -7.5 Z" fill="none" stroke="#a8842c" stroke-width="0.9" opacity="0.8"/>
+<g stroke="#3a1a1f" stroke-width="1.1" fill="none" opacity="0.85">
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(473.0 161.0) rotate(0)"/>
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(473.0 161.0) rotate(45)"/>
+</g>
+<path d="M 492.0 153.5 l 6.0 7.5 l -6.0 7.5 l -6.0 -7.5 Z" fill="none" stroke="#a8842c" stroke-width="0.9" opacity="0.8"/>
+<g stroke="#3a1a1f" stroke-width="1.1" fill="none" opacity="0.85">
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(511.0 161.0) rotate(0)"/>
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(511.0 161.0) rotate(45)"/>
+</g>
+<path d="M 530.0 153.5 l 6.0 7.5 l -6.0 7.5 l -6.0 -7.5 Z" fill="none" stroke="#a8842c" stroke-width="0.9" opacity="0.8"/>
+<g stroke="#3a1a1f" stroke-width="1.1" fill="none" opacity="0.85">
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(549.0 161.0) rotate(0)"/>
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(549.0 161.0) rotate(45)"/>
+</g>
+<path d="M 568.0 153.5 l 6.0 7.5 l -6.0 7.5 l -6.0 -7.5 Z" fill="none" stroke="#a8842c" stroke-width="0.9" opacity="0.8"/>
+<g stroke="#3a1a1f" stroke-width="1.1" fill="none" opacity="0.85">
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(587.0 161.0) rotate(0)"/>
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(587.0 161.0) rotate(45)"/>
+</g>
+<path d="M 606.0 153.5 l 6.0 7.5 l -6.0 7.5 l -6.0 -7.5 Z" fill="none" stroke="#a8842c" stroke-width="0.9" opacity="0.8"/>
+<g stroke="#3a1a1f" stroke-width="1.1" fill="none" opacity="0.85">
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(625.0 161.0) rotate(0)"/>
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(625.0 161.0) rotate(45)"/>
+</g>
+<path d="M 644.0 153.5 l 6.0 7.5 l -6.0 7.5 l -6.0 -7.5 Z" fill="none" stroke="#a8842c" stroke-width="0.9" opacity="0.8"/>
+<g stroke="#3a1a1f" stroke-width="1.1" fill="none" opacity="0.85">
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(663.0 161.0) rotate(0)"/>
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(663.0 161.0) rotate(45)"/>
+</g>
+<path d="M 682.0 153.5 l 6.0 7.5 l -6.0 7.5 l -6.0 -7.5 Z" fill="none" stroke="#a8842c" stroke-width="0.9" opacity="0.8"/>
+<g stroke="#3a1a1f" stroke-width="1.1" fill="none" opacity="0.85">
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(701.0 161.0) rotate(0)"/>
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(701.0 161.0) rotate(45)"/>
+</g>
+<path d="M 720.0 153.5 l 6.0 7.5 l -6.0 7.5 l -6.0 -7.5 Z" fill="none" stroke="#a8842c" stroke-width="0.9" opacity="0.8"/>
+<g stroke="#3a1a1f" stroke-width="1.1" fill="none" opacity="0.85">
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(739.0 161.0) rotate(0)"/>
+<rect x="-7.48" y="-7.48" width="14.96" height="14.96" transform="translate(739.0 161.0) rotate(45)"/>
+</g>
+<path d="M 758.0 153.5 l 6.0 7.5 l -6.0 7.5 l -6.0 -7.5 Z" fill="none" stroke="#a8842c" stroke-width="0.9" opacity="0.8"/>
+<text x="150" y="268" font-family="Jost" font-size="18" letter-spacing="8" fill="#a8842c">MODE PRÉSENTATION · 1954</text>
+<text x="144" y="424" font-family="Cormorant Garamond Light" font-weight="700" font-size="126" fill="#2a0d13">La Boîte</text>
+<text x="144" y="560" font-family="Cormorant Garamond Light" font-weight="700" font-size="126" fill="#2a0d13">à Merveilles</text>
+<line x1="150" y1="606" x2="700" y2="606" stroke="#a8842c" stroke-width="1.8"/>
+<line x1="150" y1="614" x2="590" y2="614" stroke="#a8842c" stroke-width="0.8" opacity="0.6"/>
+<text x="150" y="690" font-family="Cormorant Garamond Light" font-style="italic" font-size="48" fill="#5e1224">Ahmed Sefrioui</text>
+<text x="150" y="746" font-family="Jost" font-size="19" letter-spacing="5.5" fill="#4d443a">UN ENFANT · UNE VILLE · UNE BOÎTE</text>
+<text x="150" y="880" font-family="Cormorant Garamond Light" font-weight="700" font-size="42" fill="#2a0d13">Ce qu'un enfant de six ans garde</text>
+<text x="150" y="930" font-family="Cormorant Garamond Light" font-weight="700" font-size="42" fill="#2a0d13">dans une boîte.</text>
+<rect x="150" y="958" width="64" height="3" fill="#a8842c"/>
+<text x="150" y="1006" text-anchor="start" font-family="Jost" font-size="13" font-style="italic" fill="#6b5a45" letter-spacing="0.7">Planche I — la boîte du narrateur, au deuxième étage de Dar Chouafa.</text>
+<rect width="1920" height="1080" filter="url(#grainFin)" opacity="0.5"/>
+</svg>

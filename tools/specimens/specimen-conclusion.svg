@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+  <filter id="fibre">
+    <feTurbulence type="fractalNoise" baseFrequency="0.013 0.48" numOctaves="3" seed="9"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.042"/></feComponentTransfer>
+  </filter>
+  <filter id="ombrePlanche" x="-8%" y="-8%" width="116%" height="116%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+  <filter id="grainFin">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.035"/></feComponentTransfer>
+  </filter>
+  <filter id="tache"><feGaussianBlur stdDeviation="26"/></filter>
+  <radialGradient id="vignette" cx="50%" cy="46%" r="74%">
+    <stop offset="58%" stop-color="#000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#8a6a3c" stop-opacity="0.15"/>
+  </radialGradient>
+  <linearGradient id="gouttiere" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#8a6a3c" stop-opacity="0"/>
+    <stop offset="42%" stop-color="#8a6a3c" stop-opacity="0.16"/>
+    <stop offset="58%" stop-color="#8a6a3c" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#8a6a3c" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="raccord" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#f2e8d4" stop-opacity="1"/>
+    <stop offset="100%" stop-color="#f2e8d4" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="raccordBas" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#f2e8d4" stop-opacity="1"/>
+    <stop offset="100%" stop-color="#f2e8d4" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="raccordHaut" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f2e8d4" stop-opacity="1"/>
+    <stop offset="100%" stop-color="#f2e8d4" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="lueurOr" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#f0d78a" stop-opacity="0.9"/>
+    <stop offset="60%" stop-color="#efcf7d" stop-opacity="0.26"/>
+    <stop offset="100%" stop-color="#efcf7d" stop-opacity="0"/>
+  </radialGradient>
+  
+</defs>
+<rect width="1920" height="1080" fill="#f2e8d4"/>
+<rect width="1920" height="1080" filter="url(#fibre)" opacity="0.8"/>
+<circle cx="300" cy="900" r="150" fill="#a8842c" opacity="0.09" filter="url(#tache)"/>
+<circle cx="1650" cy="170" r="190" fill="#a8842c" opacity="0.07" filter="url(#tache)"/>
+<circle cx="980" cy="1010" r="220" fill="#a8842c" opacity="0.06" filter="url(#tache)"/>
+<circle cx="110" cy="110" r="120" fill="#a8842c" opacity="0.08" filter="url(#tache)"/>
+<rect width="1920" height="1080" fill="url(#vignette)"/>
+<rect x="76" y="50" width="1768" height="980" fill="none" stroke="#2a0d13" stroke-width="2.2" opacity="0.7"/>
+<rect x="88" y="62" width="1744" height="956" fill="none" stroke="#2a0d13" stroke-width="0.9" opacity="0.45"/>
+<g transform="translate(76 50)" stroke="#a8842c" stroke-width="1.5" fill="#f2e8d4"><rect x="-10" y="-10" width="20" height="20"/><rect x="-10" y="-10" width="20" height="20" transform="rotate(45)"/></g>
+<g transform="translate(1844 50)" stroke="#a8842c" stroke-width="1.5" fill="#f2e8d4"><rect x="-10" y="-10" width="20" height="20"/><rect x="-10" y="-10" width="20" height="20" transform="rotate(45)"/></g>
+<g transform="translate(76 1030)" stroke="#a8842c" stroke-width="1.5" fill="#f2e8d4"><rect x="-10" y="-10" width="20" height="20"/><rect x="-10" y="-10" width="20" height="20" transform="rotate(45)"/></g>
+<g transform="translate(1844 1030)" stroke="#a8842c" stroke-width="1.5" fill="#f2e8d4"><rect x="-10" y="-10" width="20" height="20"/><rect x="-10" y="-10" width="20" height="20" transform="rotate(45)"/></g>
+<text x="118" y="112" font-family="Jost" font-size="17" letter-spacing="3" fill="#a8842c">XXV</text><text x="1810" y="1012" text-anchor="end" font-family="Jost" font-size="16" letter-spacing="5" fill="#4d443a">25 / 25</text>
+<image x="128" y="288" width="848" height="448" href="_planche_conclusion.jpg" preserveAspectRatio="xMinYMid slice"/>
+<rect x="128" y="288" width="848" height="448" fill="none" stroke="#2a0d13" stroke-width="1.3" opacity="0.62"/>
+<rect x="135" y="295" width="834" height="434" fill="none" stroke="#2a0d13" stroke-width="0.55" opacity="0.34"/>
+<text x="1000" y="468" font-family="Cormorant Garamond Light" font-weight="700" font-size="86" fill="#2a0d13">Une boîte</text>
+<text x="1000" y="554" font-family="Cormorant Garamond Light" font-weight="700" font-size="86" fill="#2a0d13">qu'on ne</text>
+<text x="1000" y="640" font-family="Cormorant Garamond Light" font-weight="700" font-size="86" fill="#2a0d13">referme</text>
+<text x="1000" y="726" font-family="Cormorant Garamond Light" font-weight="700" font-size="86" fill="#2a0d13">jamais</text>
+<line x1="1006" y1="824" x2="1346" y2="824" stroke="#a8842c" stroke-width="1.4"/>
+<text x="1006" y="878" font-family="Cormorant Garamond Light" font-style="italic" font-size="29" fill="#5e1224">Elle ne remplace pas le monde :</text>
+<text x="1006" y="916" font-family="Cormorant Garamond Light" font-style="italic" font-size="29" fill="#5e1224">elle le rend habitable.</text>
+<text x="150" y="968" text-anchor="start" font-family="Jost" font-size="14" font-style="italic" fill="#6b5a45" letter-spacing="0.7">La Boîte à Merveilles, Ahmed Sefrioui, Éditions du Seuil, 1954.</text>
+<rect width="1920" height="1080" filter="url(#grainFin)" opacity="0.5"/>
+</svg>
