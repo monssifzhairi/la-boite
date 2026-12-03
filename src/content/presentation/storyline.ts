@@ -348,7 +348,7 @@ export const SLIDES: Slide[] = [
       nature: "fait",
       sources: ["S2", "S4"],
       reserve:
-        "L'épisode de la chaînette est rattaché au chapitre V par S4 et au chapitre VI par d'autres fiches (D2) : le fait est certain, sa place exacte reste discutée.",
+        "L'épisode de la chaînette clôt le chapitre V selon S4, S6 et les résumés détaillés (D2) ; quelques fiches le rattachent au chapitre VI.",
     },
     note: {
       audience: "La mort d'un homme du quartier et la terreur de l'enfant.",
@@ -356,7 +356,7 @@ export const SLIDES: Slide[] = [
         "Montrer que le récit ne craint pas les scènes dures. La mort du coiffeur n'est pas un détail : elle explique les cauchemars et la peur qui accompagneront l'enfant. Mentionner la chaînette comme un exemple de deuil enfantin.",
       transition: "Avant la fête, la maison se met à préparer un grand jour.",
       vigilance:
-        "Signaler la réserve D2 sans la transformer en certitude : le fait est attesté, son emplacement précis ne l'est pas.",
+        "Le fait est attesté et sa place habituelle est la fin du chapitre V : ne pas le déplacer au chapitre VI sans le préciser.",
       duree: "30 s",
     },
   },

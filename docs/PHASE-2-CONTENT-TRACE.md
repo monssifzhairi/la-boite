@@ -56,7 +56,7 @@ isolé : chacun de ses corrigés est sourcé, voir § 3.
 | Réf. | État en Phase 1 | Traitement en Phase 2 |
 |---|---|---|
 | **D1** — chapitre des bracelets | Contesté | Retenu au **chapitre VIII** (S2, S4, S5 concordants). Signalé en note de vigilance. |
-| **D2** — chaînette volée par le chat | Contesté (V ou VI) | **Partiellement résolu** : S4 situe l'épisode au **chapitre V**. Le fait est certain, l'emplacement reste discuté ; la diapositive 11 porte la réserve. |
+| **D2** — chaînette volée par le chat | Contesté (V ou VI) | **Résolu** : S4, S6 et les résumés détaillés placent l'épisode à la fin du **chapitre V**. Le deck le situe là et signale le désaccord de quelques fiches. |
 | **D3** — contenu de la boîte | Listes divergentes | Liste présentée comme « celle des analyses » (S6), jamais comme une citation. |
 | **D4** — « premier roman marocain » | Nuance nécessaire | Formulation « longtemps présenté comme… » + réserve explicite (D4) sur la diapositive 4. |
 | **D5** — découpage saisonnier | Cadre d'analyse | Diapositive 19 classée « Analyse », réserve affichée. |

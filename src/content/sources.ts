@@ -314,9 +314,10 @@ export const INCERTITUDES: Incertitude[] = [
   {
     id: "D2",
     detail: "Chaînette volée par le chat de Zineb",
-    divergence: "Chapitre V (S4) contre chapitre VI (sources de type S3).",
+    divergence:
+      "Chapitre V pour S4, S6 et les résumés détaillés consultés, qui placent l'épisode à la fin du chapitre ; certaines fiches le rattachent au chapitre VI.",
     traitement:
-      "Ne pas dater précisément cet épisode tant qu'il n'est pas vérifié sur l'édition.",
+      "Retenir le chapitre V, majoritaire et cohérent avec le déroulé du récit ; vérification sur l'édition imprimée en phase ultérieure.",
   },
   {
     id: "D3",
