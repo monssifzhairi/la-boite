@@ -34,7 +34,7 @@ S10 (Riwaya, analyse), S11–S13 (biographie et presse), S17 (bibliographie).
 | 14 | Chapitre VIII | Fait | S2, S4 | Chapitre de l'incident (D1) |
 | 15 | Chapitre IX | Fait | S2, S4 | Nature de l'emploi du père non précisée |
 | 16 | Chapitre X | Fait | S2, S4 | Rapprochement panier/boîte = interprétation |
-| 17 | Chapitre XI | Fait | S2, S4 | Qui annonce le divorce (D10) |
+| 17 | Chapitre XI | Fait | S2, S4, S6 | Salama annonce le divorce, Zhor le confirme |
 | 18 | Chapitre XII | Fait | S2, S4 | Pas de retour à la prospérité affirmé |
 | 19 | Neuf mois, trois saisons | **Analyse** | S2, S6 | Découpage saisonnier = cadre d'analyse (D5) |
 | 20 | Un enfant, deux parents | Fait | S2, S6 | — |
@@ -63,8 +63,8 @@ isolé : chacun de ses corrigés est sourcé, voir § 3.
 | **D6** — titres de chapitres | Inexistants | Numérotation romaine + sous-titre éditorial, avec note de vigilance au chapitre I. |
 | **D7** — pagination | Variable selon l'édition | **Aucune référence de page** dans le deck. |
 | **D8** — citation de l'incipit | Non vérifiée sur l'édition | **Aucune citation** dans le deck, y compris dans les notes. |
-| **D9** (nouvelle) — déménagement du msid | Signalé par S4 seul | **Non repris** dans le deck : une seule source, donc retiré. |
-| **D10** (nouvelle) — qui annonce le divorce | Divergence S2/S4 | Diapositive 17 formulée sans attribution nominative, réserve affichée. |
+| **D9** — déménagement du msid | Signalé par S4 seul | **Non repris** dans le deck : une seule source, donc écarté. |
+| **D10** — qui annonce le divorce | **Non retenue** : vérification faite, il n'y a pas de divergence | Salama annonce la nouvelle et Zhor la confirme (S2, S4, S6). Le chapitre XI énonce ce fait sans réserve. |
 
 ---
 

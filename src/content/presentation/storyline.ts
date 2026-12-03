@@ -523,24 +523,20 @@ export const SLIDES: Slide[] = [
     evenements: [
       "Salama, l'entremetteuse, rend visite chez Lalla Aïcha.",
       "Elle évoque le mariage de Moulay Larbi.",
-      "Les tensions du couple occupent les conversations.",
-      "Zhor confirme la séparation.",
+      "Salama annonce le prochain divorce de Moulay Larbi.",
+      "Zhor, venue emprunter de la menthe, confirme la nouvelle.",
     ],
     personnages: ["Salama", "Lalla Aïcha", "Moulay Larbi", "Zhor", "Lalla Zoubida"],
     portee:
       "Le mariage et l'entremise sont des rouages de la vie sociale, dont les femmes sont les actrices.",
-    ancrage: {
-      nature: "fait",
-      sources: ["S2", "S4"],
-      reserve: "D10 : les sources divergent sur qui annonce la nouvelle du divorce.",
-    },
+    ancrage: { nature: "fait", sources: ["S2", "S4", "S6"] },
     note: {
       audience: "Une entremetteuse, un mariage, une séparation.",
       developpement:
         "Expliquer le rôle de l'entremetteuse, personnage social important au Maroc traditionnel. Faire remarquer que cette intrigue secondaire fait écho au mariage et à la famille, thèmes centraux du roman.",
       transition: "Il reste une question : le père va-t-il revenir ?",
       vigilance:
-        "Ne pas attribuer nominativement l'annonce du divorce sans réserve (D10) : dire « la nouvelle circule ».",
+        "La nouvelle est apportée par Salama, puis confirmée par Zhor : ne pas inverser les deux rôles.",
       duree: "30 s",
     },
   },

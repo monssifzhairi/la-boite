@@ -61,8 +61,8 @@ Sinon il est formulé comme interprétation, assorti d'une réserve, ou retiré.
 - **Aucune citation** du roman : aucune n'a pu être vérifiée sur l'édition
   imprimée.
 - **Aucune référence de page** : la pagination varie selon les éditions.
-- Les incertitudes D2 (chaînette), D5 (saisons) et D10 (divorce) sont
-  explicitées dans les notes du présentateur.
+- Deux réserves sont explicitées dans les notes du présentateur : D2 (chapitre
+  exact de la chaînette) et D5 (découpage saisonnier).
 
 Le détail diapositive par diapositive se trouve dans
 `docs/PHASE-2-CONTENT-TRACE.md`.

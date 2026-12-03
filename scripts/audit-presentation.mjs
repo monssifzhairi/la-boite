@@ -157,8 +157,8 @@ async function main() {
   );
   verifier(
     "Contenu",
-    "Les réserves (D2, D5, D10) sont tracées",
-    notesTexte.includes("D2") && notesTexte.includes("D5") && notesTexte.includes("D10")
+    "Les réserves (D2, D5) sont tracées dans les notes",
+    notesTexte.includes("D2") && notesTexte.includes("D5")
   );
 
   // --- 4. Quiz ---

@@ -145,8 +145,8 @@ async function main() {
     "Liens externes protégés (rel=noopener)",
     (apropos.texte.match(/rel="noopener noreferrer"/g) ?? []).length === 18
   );
-  // Le registre s'enrichit au fil des phases (D9, D10 en Phase 2) : on vérifie
-  // que la liste est continue et complète, pas qu'elle s'arrête à un numéro fixe.
+  // Le registre peut s'enrichir au fil des phases : on vérifie que la liste
+  // affichée est continue et complète (D1, D2, D3…), pas un numéro final figé.
   const incertitudes = new Set((apropos.texte.match(/>D\d+</g) ?? []).map((t) => t.slice(1, -1)));
   const numeros = [...incertitudes].map((d) => Number(d.slice(1))).sort((a, b) => a - b);
   const continu = numeros.length > 0 && numeros.every((n, i) => n === i + 1);

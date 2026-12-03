@@ -22,7 +22,7 @@ export interface Ancrage {
   nature: Nature;
   /** Sources mobilisées (vide pour une pure interprétation). */
   sources: SourceId[];
-  /** Mention libre quand un point reste incertain (D1–D10). */
+  /** Mention libre quand un point reste incertain (D1–D8). */
   reserve?: string;
 }
 
