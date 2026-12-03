@@ -32,7 +32,7 @@ export default function AProposPage() {
           <h1 className="mt-6 font-display text-4xl font-bold text-bordeaux sm:text-5xl">
             À propos et sources
           </h1>
-          <Ornament className="mt-4 text-or" />
+          <Ornament className="mt-4 text-or-profond" />
           <p className="texte-long mt-4 text-lg text-encre-doux">
             Ce site est une expérience littéraire numérique consacrée à{" "}
             <em>La Boîte à Merveilles</em> d’Ahmed Sefrioui. Tous les résumés, analyses et

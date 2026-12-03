@@ -8,7 +8,7 @@ export default function NotFoundPage() {
     <section>
       <Container>
         <div className="flex flex-col items-center py-24 text-center">
-          <Ornament className="text-or" />
+          <Ornament className="text-or-profond" />
           <p className="mt-8 font-display text-8xl font-bold text-bordeaux">404</p>
           <h1 className="mt-4 font-display text-3xl font-semibold text-bordeaux sm:text-4xl">
             Page introuvable

@@ -15,7 +15,7 @@ export default function ErrorPage({
     <section>
       <Container>
         <div className="flex flex-col items-center py-24 text-center">
-          <Ornament className="text-or" />
+          <Ornament className="text-or-profond" />
           <h1 className="mt-8 font-display text-4xl font-bold text-bordeaux">
             Une erreur est survenue
           </h1>

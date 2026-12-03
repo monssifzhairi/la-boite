@@ -39,7 +39,7 @@ export default function SectionEnPreparation({
             <h1 className="mt-4 font-display text-4xl font-bold text-bordeaux sm:text-5xl">
               {section}
             </h1>
-            <Ornament className="mt-4 text-or" />
+            <Ornament className="mt-4 text-or-profond" />
             <p className="mt-4 text-lg text-encre-doux">{intro}</p>
           </div>
 

@@ -18,6 +18,8 @@
   --color-bordeaux-fonce: #47101c;
   --color-or: #c9a227;
   --color-or-doux: #e3c766;
+  /* Variante lisible sur fond ivoire (4,6:1 sur ivoire-foncé, 5,1:1 sur ivoire) */
+  --color-or-profond: #7d6314;
   --color-ivoire: #f7f1e3;
   --color-ivoire-fonce: #efe6d2;
   --color-cedre: #2b1d12;

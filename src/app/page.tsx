@@ -43,7 +43,7 @@ export default function HomePage() {
             <h2 className="font-display text-3xl font-bold text-bordeaux sm:text-4xl">
               Le parcours du visiteur
             </h2>
-            <Ornament className="mt-4 text-or" />
+            <Ornament className="mt-4 text-or-profond" />
             <p className="texte-long mt-4 text-encre-doux">
               L’expérience se déploie en sept salles. Chacune est pensée comme une étape
               de visite : découvrir, lire, explorer, analyser, apprendre.
@@ -62,7 +62,7 @@ export default function HomePage() {
                   key={titre}
                   className="rounded-lg border border-bordure bg-ivoire p-5 shadow-carte"
                 >
-                  <span className="font-display text-3xl font-bold text-or">
+                  <span className="font-display text-3xl font-bold text-or-profond">
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <h3 className="mt-2 font-display text-xl font-semibold text-bordeaux">
