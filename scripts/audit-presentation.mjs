@@ -14,7 +14,12 @@
  * Usage : node scripts/audit-presentation.mjs [baseUrl]
  */
 
+import { readFileSync } from "node:fs";
+
 const BASE = process.argv[2] ?? "https://la-boite-a-merveilles.vercel.app";
+
+/** Source du contenu, pour les contrôles qui ne dépendent pas du rendu. */
+const SOURCE = readFileSync(new URL("../src/content/presentation/storyline.ts", import.meta.url), "utf8");
 
 const resultats = [];
 let echecs = 0;
@@ -161,6 +166,46 @@ async function main() {
     "Quiz",
     "Aucune réponse du quiz dans le HTML projeté avant action",
     !quiz.texte.includes("Le narrateur est Sidi Mohammed, six ans ; l'auteur")
+  );
+
+  // --- 4 bis. Cohérence du minutage ---
+  // « 1 min 30 » comme « 45 s » ou « 1 h 05 » : le nombre nu après « min »
+  // désigne des secondes, il ne doit pas être ignoré.
+  const enSecondes = (txt) => {
+    const heures = txt.match(/(\d+)\s*h\s*(\d+)?/);
+    const minutes = txt.match(/(\d+)\s*min(?:utes?)?\s*(\d+)?\s*(?:s(?:ec(?:ondes?)?)?\b)?/);
+    if (minutes) {
+      return Number(minutes[1]) * 60 + (minutes[2] ? Number(minutes[2]) : 0);
+    }
+    if (heures) {
+      return Number(heures[1]) * 3600 + (heures[2] ? Number(heures[2]) * 60 : 0);
+    }
+    const sec = txt.match(/(\d+)\s*s/);
+    return sec ? Number(sec[1]) : 0;
+  };
+
+  const dureesParties = [...SOURCE.matchAll(/dureeCible: "([^"]+)"/g)].map((m) => m[1]);
+  const totalParties = dureesParties.reduce((n, d) => n + enSecondes(d), 0);
+  const dureesSlides = [...SOURCE.matchAll(/duree: "([^"]+)"/g)].map((m) => m[1]);
+  const totalSlides = dureesSlides.reduce((n, d) => n + enSecondes(d), 0);
+
+  verifier(
+    "Minutage",
+    "Le total tient dans la cible de 12 à 15 minutes",
+    totalParties >= 720 && totalParties <= 900,
+    `${Math.floor(totalParties / 60)} min ${String(totalParties % 60).padStart(2, "0")} s`
+  );
+  verifier(
+    "Minutage",
+    "Le total des parties correspond à la somme des diapositives",
+    Math.abs(totalParties - totalSlides) <= 30,
+    `parties ${totalParties} s · diapositives ${totalSlides} s`
+  );
+  verifier(
+    "Minutage",
+    "Chaque partie a une durée cible renseignée",
+    dureesParties.length === 9 && dureesParties.every((d) => enSecondes(d) > 0),
+    `${dureesParties.length} parties`
   );
 
   // --- 5. Langue et absence de citation ---
