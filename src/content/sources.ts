@@ -363,6 +363,22 @@ export const INCERTITUDES: Incertitude[] = [
     traitement:
       "Vérifier sur l'édition imprimée avant toute publication ; aucune autre citation sans vérification.",
   },
+  {
+    id: "D9",
+    detail: "Déménagement du msid vers un sanctuaire (chapitre VIII)",
+    divergence:
+      "Signalé par S4 seul ; S2, qui détaille le chapitre, n'en fait pas mention.",
+    traitement:
+      "Non repris dans le mode présentation : une seule source, donc écarté par la règle des deux sources concordantes.",
+  },
+  {
+    id: "D10",
+    detail: "Qui annonce à Lalla Zoubida la nouvelle du divorce de Lalla Aïcha",
+    divergence:
+      "S2 et S4 ne désignent pas le même personnage ; S2 situe l'annonce dans un moment collectif.",
+    traitement:
+      "Ne pas attribuer l'annonce nominativement : formuler « la nouvelle circule » et signaler la divergence en note.",
+  },
 ];
 
 export const EDITION_REFERENCE = {

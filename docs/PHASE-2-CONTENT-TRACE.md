@@ -44,8 +44,10 @@ S10 (Riwaya, analyse), S11–S13 (biographie et presse), S17 (bibliographie).
 | 24 | Quiz (8 questions) | Fait | S2, S4, S6, S10, S17 | Voir §3 |
 | 25 | Conclusion | — | — | Aucun énoncé factuel |
 
-**Bilan :** 19 diapositives classées « Fait », 3 classées « Analyse », 3 sans énoncé factuel
-(ouverture, quiz déjà compté, conclusion).
+**Bilan :** sur 25 diapositives, **22 portent un ancrage** — 19 classées « Fait »,
+3 classées « Analyse ». **3 n'en portent pas**, par nature : l'ouverture (diapositive 1),
+le quiz (diapositive 24) et la conclusion (diapositive 25). Le quiz n'est pas un énoncé
+isolé : chacun de ses corrigés est sourcé, voir § 3.
 
 ---
 

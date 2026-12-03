@@ -20,6 +20,7 @@ const BASE = process.argv[2] ?? "https://la-boite-a-merveilles.vercel.app";
 
 /** Source du contenu, pour les contrôles qui ne dépendent pas du rendu. */
 const SOURCE = readFileSync(new URL("../src/content/presentation/storyline.ts", import.meta.url), "utf8");
+const SOURCES_REGISTRE = readFileSync(new URL("../src/content/sources.ts", import.meta.url), "utf8");
 
 const resultats = [];
 let echecs = 0;
@@ -206,6 +207,22 @@ async function main() {
     "Chaque partie a une durée cible renseignée",
     dureesParties.length === 9 && dureesParties.every((d) => enSecondes(d) > 0),
     `${dureesParties.length} parties`
+  );
+
+  // --- 4 ter. Les réserves citées existent dans le registre des sources ---
+  const reservesDeck = [...new Set([...SOURCE.matchAll(/\bD\d+\b/g)].map((m) => m[0]))].sort();
+  const reservesRegistre = new Set(
+    [...SOURCES_REGISTRE.matchAll(/id: "(D\d+)"/g)].map((m) => m[1])
+  );
+  const reservesInconnues = reservesDeck.filter((d) => !reservesRegistre.has(d));
+
+  verifier(
+    "Traçabilité",
+    "Chaque réserve (D…) citée dans le deck existe dans le registre",
+    reservesInconnues.length === 0,
+    reservesInconnues.length === 0
+      ? `${reservesDeck.length} réserves citées, toutes définies`
+      : `inconnues : ${reservesInconnues.join(", ")}`
   );
 
   // --- 5. Langue et absence de citation ---
