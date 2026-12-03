@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ */
+/* Variables des polices (définies par next/font sur <html>)           */
+/* ------------------------------------------------------------------ */
+@theme inline {
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-ui: var(--font-ui);
+  --font-arabic: var(--font-arabic);
+}
+
+/* ------------------------------------------------------------------ */
+/* Design tokens — identité « musée littéraire »                       */
+/* ------------------------------------------------------------------ */
+@theme {
+  --color-bordeaux: #5e1224;
+  --color-bordeaux-fonce: #47101c;
+  --color-or: #c9a227;
+  --color-or-doux: #e3c766;
+  --color-ivoire: #f7f1e3;
+  --color-ivoire-fonce: #efe6d2;
+  --color-cedre: #2b1d12;
+  --color-cedre-doux: #4a3421;
+  --color-emeraude: #1e4d3b;
+  --color-emeraude-clair: #2e6b52;
+  --color-encre: #17120e;
+  --color-encre-doux: #4d443a;
+  --color-bordure: #d9cdb2;
+  --color-succes: #1e4d3b;
+  --color-erreur: #8c2b2b;
+
+  --shadow-carte: 0 1px 2px rgb(23 18 14 / 0.06), 0 8px 24px -12px rgb(23 18 14 / 0.18);
+  --shadow-carte-survol: 0 2px 4px rgb(23 18 14 / 0.08), 0 16px 32px -16px rgb(23 18 14 / 0.25);
+}
+
+/* ------------------------------------------------------------------ */
+/* Base                                                                */
+/* ------------------------------------------------------------------ */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ivoire font-body text-encre antialiased;
+    line-height: 1.7;
+  }
+
+  ::selection {
+    background: var(--color-or);
+    color: var(--color-encre);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-or);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Respect de prefers-reduced-motion                                   */
+/* ------------------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Utilitaires éditoriaux                                              */
+/* ------------------------------------------------------------------ */
+@layer components {
+  /* Lien d'évitement pour l'accessibilité clavier */
+  .skip-link {
+    @apply sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:rounded focus:bg-bordeaux focus:px-4 focus:py-2 focus:font-ui focus:text-ivoire;
+  }
+
+  /* Colonne de lecture longue (≤ 65ch) */
+  .texte-long {
+    max-width: 65ch;
+  }
+
+  /* Grain de papier subtil (SVG noise, sans image externe) */
+  .grain-papier {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+  }
+
+  /* Lettrine sobre pour les chapitres */
+  .lettrine::first-letter {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 3.4em;
+    line-height: 0.85;
+    float: left;
+    padding-right: 0.12em;
+    padding-top: 0.08em;
+    color: var(--color-bordeaux);
+  }
+}
