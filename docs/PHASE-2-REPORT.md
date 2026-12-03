@@ -96,7 +96,7 @@ Mesure du cas le plus dense : la diapositive de chapitre la plus chargée occupe
 | `npm run lint` | aucun avertissement |
 | `npm run build` | 17 routes statiques |
 | `scripts/audit-deploiement.mjs` (Phase 1) | **96/96** |
-| `scripts/audit-presentation.mjs` (deck) | **28/28** |
+| `scripts/audit-presentation.mjs` (deck) | **29/29** |
 | `scripts/audit-typographie.mjs` (projection) | **11/11** |
 
 Contrôles notables de l'audit du deck :

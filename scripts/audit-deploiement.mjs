@@ -145,8 +145,17 @@ async function main() {
     "Liens externes protégés (rel=noopener)",
     (apropos.texte.match(/rel="noopener noreferrer"/g) ?? []).length === 18
   );
-  const incertitudes = new Set(apropos.texte.match(/>D\d+</g) ?? []);
-  verifier("Contenu", "Incertitudes documentées D1–D8", incertitudes.size === 8, `${incertitudes.size} trouvées`);
+  // Le registre s'enrichit au fil des phases (D9, D10 en Phase 2) : on vérifie
+  // que la liste est continue et complète, pas qu'elle s'arrête à un numéro fixe.
+  const incertitudes = new Set((apropos.texte.match(/>D\d+</g) ?? []).map((t) => t.slice(1, -1)));
+  const numeros = [...incertitudes].map((d) => Number(d.slice(1))).sort((a, b) => a - b);
+  const continu = numeros.length > 0 && numeros.every((n, i) => n === i + 1);
+  verifier(
+    "Contenu",
+    "Incertitudes documentées, liste continue à partir de D1",
+    continu,
+    `D1–D${numeros.length} (${numeros.length} entrées)`
+  );
 
   // --- Rapport ---
   console.log("");
