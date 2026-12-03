@@ -19,7 +19,7 @@ export default function Breadcrumb({ items }: BreadcrumbProps) {
           return (
             <li key={item.label} className="flex items-center gap-1.5">
               {index > 0 ? (
-                <span aria-hidden="true" className="text-or">
+                <span aria-hidden="true" className="text-encre-doux">
                   ·
                 </span>
               ) : null}

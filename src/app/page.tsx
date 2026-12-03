@@ -29,7 +29,7 @@ export default function HomePage() {
               <Button href="/a-propos" variant="or" size="grand">
                 Consulter les sources
               </Button>
-              <Button href="/chapitres" variant="fantome" size="grand" className="border-ivoire/50 text-ivoire hover:bg-ivoire/10">
+              <Button href="/chapitres" variant="fantome" size="grand" className="border-ivoire/70 text-ivoire hover:bg-ivoire/10">
                 Les 12 chapitres
               </Button>
             </div>

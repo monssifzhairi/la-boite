@@ -26,6 +26,10 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  // Les aperçus de liens affichent toujours le titre et la description.
+  twitter: {
+    card: "summary",
+  },
 };
 
 export const viewport: Viewport = {
