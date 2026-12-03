@@ -3,8 +3,10 @@
 import { useEffect, useState } from "react";
 import type { Slide } from "@/content/presentation/types";
 import { QUESTIONS_QUIZ } from "@/content/presentation/quiz-classe";
+import { PLATES } from "@/content/presentation/plates";
 import { cx } from "@/lib/format";
 import Ornament from "@/components/Ornament";
+import Plate from "./Plate";
 
 interface QuizClasseProps {
   slide: Extract<Slide, { type: "quiz" }>;
@@ -46,8 +48,57 @@ export default function QuizClasse({ slide }: QuizClasseProps) {
     setRevele(false);
   }
 
+  const planche = PLATES[slide.id];
+
   return (
-    <article className="flex w-full max-w-5xl flex-col justify-center py-4">
+    <article className="flex w-full max-w-[104rem] items-center gap-8 py-4 lg:gap-14">
+      <div className="min-w-0 flex-1">
+        <QuizCorps
+          slide={slide}
+          num={num}
+          revele={revele}
+          derniere={derniere}
+          question={question}
+          onRevele={() => setRevele(true)}
+          onPrecedente={precedente}
+          onSuivante={suivante}
+        />
+      </div>
+      {planche ? (
+        // planche de manuel, en marge : l'atmosphère de la salle sans
+        // jamais gêner la lecture des questions
+        <Plate
+          plate={planche}
+          numero={String(slide.numero).padStart(2, "0")}
+          className="hidden w-[26rem] shrink-0 xl:flex"
+        />
+      ) : null}
+    </article>
+  );
+}
+
+/** Corps du quiz : en-tête, question, propositions, corrigé. */
+function QuizCorps({
+  slide,
+  num,
+  revele,
+  derniere,
+  question,
+  onRevele,
+  onPrecedente,
+  onSuivante,
+}: {
+  slide: Extract<Slide, { type: "quiz" }>;
+  num: number;
+  revele: boolean;
+  derniere: boolean;
+  question: (typeof QUESTIONS_QUIZ)[number];
+  onRevele: () => void;
+  onPrecedente: () => void;
+  onSuivante: () => void;
+}) {
+  return (
+    <div className="flex w-full flex-col">
       <header className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-3">
           <Ornament className="text-or-profond" />
@@ -58,7 +109,7 @@ export default function QuizClasse({ slide }: QuizClasseProps) {
         <div className="flex items-center gap-2">
           <button
             type="button"
-            onClick={precedente}
+            onClick={onPrecedente}
             disabled={num === 0}
             className="rounded border border-bordure px-3 py-1.5 font-ui text-sm text-encre-doux disabled:opacity-30"
           >
@@ -66,7 +117,7 @@ export default function QuizClasse({ slide }: QuizClasseProps) {
           </button>
           <button
             type="button"
-            onClick={suivante}
+            onClick={onSuivante}
             disabled={derniere}
             className="rounded border border-bordure px-3 py-1.5 font-ui text-sm text-encre-doux disabled:opacity-30"
           >
@@ -75,7 +126,10 @@ export default function QuizClasse({ slide }: QuizClasseProps) {
         </div>
       </header>
 
-      <h2 className="mt-6 font-display text-3xl leading-tight font-bold text-bordeaux lg:text-4xl">
+      <p className="mt-6 font-ui text-[0.68rem] tracking-[0.28em] text-encre-doux uppercase">
+        {slide.titre}
+      </p>
+      <h2 className="mt-2 font-display text-3xl leading-tight font-bold text-bordeaux lg:text-4xl">
         {question.question}
       </h2>
 
@@ -132,7 +186,7 @@ export default function QuizClasse({ slide }: QuizClasseProps) {
         ) : (
           <button
             type="button"
-            onClick={() => setRevele(true)}
+            onClick={onRevele}
             className="rounded bg-bordeaux px-5 py-2.5 font-ui font-medium text-ivoire hover:bg-bordeaux-fonce"
           >
             Révéler la réponse (Entrée)
@@ -141,6 +195,6 @@ export default function QuizClasse({ slide }: QuizClasseProps) {
       </div>
 
       <p className="mt-4 font-ui text-xs text-encre-doux">{slide.chapeau}</p>
-    </article>
+    </div>
   );
 }

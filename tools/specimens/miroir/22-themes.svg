@@ -1,38 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
 <rect width="1920" height="1080" fill="#f7f1e3"/>
 
-<image x="1000.0" y="280.0" width="844.0" height="540" href="_planche_themes.jpg" preserveAspectRatio="xMidYMid slice"/>
-<rect x="1000.0" y="280.0" width="844.0" height="540" fill="none" stroke="#17120e" stroke-width="1" opacity="0.55"/>
-<rect x="1005.0" y="285.0" width="834.0" height="530" fill="none" stroke="#17120e" stroke-width="0.6" opacity="0.3"/>
-<text x="1000.0" y="840.0" font-family="display600" font-size="15.5" font-weight="400" fill="#4d443a" text-anchor="start" font-style="italic" letter-spacing="0">Planche 22 — L'imaginaire : la boîte comme passage entre deux mondes.</text>
-<text x="76.0" y="200.0" font-family="ui500" font-size="11.0" font-weight="400" fill="#7d6314" text-anchor="start" letter-spacing="2.6">THÈMES ET ANALYSE</text>
+<image x="1008.0" y="269.0" width="836.0" height="562" href="_crop_themes_50_50_836x562.png" preserveAspectRatio="none"/>
+<rect x="1008.0" y="269.0" width="836.0" height="562" fill="none" stroke="#17120e" stroke-width="1" opacity="0.55"/>
+<rect x="1013.0" y="274.0" width="826.0" height="552" fill="none" stroke="#17120e" stroke-width="0.6" opacity="0.3"/>
+<text x="1008.0" y="851.0" font-family="Cormorant Garamond Light SemiBold" font-size="15.5" font-weight="400" fill="#4d443a" text-anchor="start" font-style="italic" letter-spacing="0">Planche 22 — L'imaginaire : la boîte comme passage entre deux mondes.</text>
+<g transform="translate(0,40.2)">
+<text x="76.0" y="150.0" font-family="Jost Medium" font-size="11.0" font-weight="400" fill="#7d6314" text-anchor="start" letter-spacing="2.6">THÈMES ET ANALYSE</text>
 
-<text x="76.0" y="245.2" font-family="display700" font-size="58.0" font-weight="400" fill="#5e1224" text-anchor="start" letter-spacing="0">Quatre thèmes pour lire le roman</text>
-<rect x="76" y="274.24" width="220" height="1.4" fill="#c9a227"/>
-<rect x="76" y="278.24" width="150" height="1" fill="#c9a227" opacity="0.5"/>
-<text x="76.0" y="298.2" font-family="display600" font-size="29.0" font-weight="400" fill="#5e1224" text-anchor="start" font-style="italic" letter-spacing="0">Les thèmes se répondent : la solitude est le moteur de tout le récit.</text>
-<rect x="76.0" y="347.24" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 352.24)"/>
-<text x="102.0" y="360.2" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">La solitude : le narrateur se</text>
-<text x="102.0" y="396.2" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">sent seul, même entouré.</text>
-<rect x="510.0" y="347.24" width="10" height="10" fill="#7d6314" transform="rotate(45 515.0 352.24)"/>
-<text x="536.0" y="360.2" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">L'imaginaire contre le réel :</text>
-<text x="536.0" y="396.2" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">la boîte comme passage</text>
-<text x="536.0" y="432.2" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">entre les deux.</text>
-<rect x="76.0" y="431.24" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 436.24)"/>
-<text x="102.0" y="444.2" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">La famille et le voisinage :</text>
-<text x="102.0" y="480.2" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">solidarité et tensions.</text>
-<rect x="510.0" y="467.24" width="10" height="10" fill="#5e1224" transform="rotate(45 515.0 472.24)"/>
-<text x="536.0" y="480.2" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">La foi populaire :</text>
-<text x="536.0" y="516.2" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">sanctuaires, voyance,</text>
-<text x="536.0" y="552.2" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">superstitions.</text>
-<rect x="76.0" y="515.24" width="10" height="10" fill="#7d6314" transform="rotate(45 81.0 520.24)"/>
-<text x="102.0" y="528.2" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Le passage à l'âge adulte :</text>
-<text x="102.0" y="564.2" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">regarder le monde sans le</text>
-<text x="102.0" y="600.2" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">comprendre.</text>
-<line x1="76" y1="1006" x2="920.0" y2="1006" stroke="#d9cdb2" stroke-width="1"/>
-<rect x="76" y="1019" width="74" height="14" fill="#5e1224"/>
-<text x="81.0" y="1029.0" font-family="ui500" font-size="8.5" font-weight="400" fill="#f7f1e3" text-anchor="start" letter-spacing="1.2">Analyse</text>
-<text x="156.0" y="1029.0" font-family="ui" font-size="9.5" font-weight="400" fill="#4d443a" text-anchor="start" letter-spacing="0">Sources : S6, S10</text>
-<text x="156.0" y="1042.0" font-family="ui" font-size="9.5" font-weight="400" fill="#4d443a" text-anchor="start" font-style="italic" letter-spacing="0">Thèmes proposés par les analyses littéraires, non nommés par l'auteur.</text>
-<text x="1844.0" y="1052.0" font-family="ui" font-size="15.0" font-weight="400" fill="#4d443a" text-anchor="end" letter-spacing="1.5">22 / 25</text>
+<text x="76.0" y="193.7" font-family="Cormorant Garamond Light" font-size="56.0" font-weight="400" fill="#5e1224" text-anchor="start" letter-spacing="0">Quatre thèmes pour lire le roman</text>
+<rect x="76" y="221.68" width="220" height="1.4" fill="#c9a227"/>
+<rect x="76" y="225.68" width="150" height="1" fill="#c9a227" opacity="0.5"/>
+<text x="76.0" y="259.7" font-family="Cormorant Garamond Light SemiBold" font-size="29.0" font-weight="400" fill="#5e1224" text-anchor="start" font-style="italic" letter-spacing="0">Les thèmes se répondent : la solitude est le moteur de tout le récit.</text>
+<rect x="76.0" y="296.68" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 301.68)"/>
+<text x="102.0" y="309.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">La solitude : le</text>
+<text x="102.0" y="350.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">narrateur se sent seul,</text>
+<text x="102.0" y="391.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">même entouré.</text>
+<rect x="523.0" y="296.68" width="10" height="10" fill="#7d6314" transform="rotate(45 528.0 301.68)"/>
+<text x="549.0" y="309.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">L'imaginaire contre le</text>
+<text x="549.0" y="350.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">réel : la boîte comme</text>
+<text x="549.0" y="391.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">passage entre les deux.</text>
+<rect x="76.0" y="431.68" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 436.68)"/>
+<text x="102.0" y="444.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">La famille et le</text>
+<text x="102.0" y="485.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">voisinage : solidarité</text>
+<text x="102.0" y="526.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">et tensions.</text>
+<rect x="523.0" y="431.68" width="10" height="10" fill="#5e1224" transform="rotate(45 528.0 436.68)"/>
+<text x="549.0" y="444.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">La foi populaire :</text>
+<text x="549.0" y="485.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">sanctuaires, voyance,</text>
+<text x="549.0" y="526.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">superstitions.</text>
+<rect x="76.0" y="566.6800000000001" width="10" height="10" fill="#7d6314" transform="rotate(45 81.0 571.6800000000001)"/>
+<text x="102.0" y="579.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Le passage à l'âge</text>
+<text x="102.0" y="620.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">adulte : regarder le</text>
+<text x="102.0" y="661.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">monde sans le</text>
+<text x="102.0" y="702.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">comprendre.</text>
+<line x1="76" y1="775.6800000000001" x2="900.0" y2="775.6800000000001" stroke="#d9cdb2" stroke-width="1"/>
+<rect x="76" y="788.6800000000001" width="74" height="14" fill="#5e1224"/>
+<text x="81.0" y="798.7" font-family="Jost Medium" font-size="8.5" font-weight="400" fill="#f7f1e3" text-anchor="start" letter-spacing="1.2">Analyse</text>
+<text x="156.0" y="798.7" font-family="Jost" font-size="9.5" font-weight="400" fill="#4d443a" text-anchor="start" letter-spacing="0">Sources : S6, S10</text>
+<text x="156.0" y="811.7" font-family="Jost" font-size="9.5" font-weight="400" fill="#4d443a" text-anchor="start" font-style="italic" letter-spacing="0">Thèmes proposés par les analyses littéraires, non nommés par l'auteur.</text>
+</g>
+<text x="1844.0" y="1052.0" font-family="Jost" font-size="15.0" font-weight="400" fill="#4d443a" text-anchor="end" letter-spacing="1.5">22 / 25</text>
 </svg>

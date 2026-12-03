@@ -56,6 +56,8 @@ const planches = [
   ["s18-parents.png", "personnages"],
   ["s19-quartier.png", "quartier"],
   ["s20-themes.png", "themes"],
+  ["s21-analyse.png", "analyse"],
+  ["s22-quiz.png", "quiz"],
 ];
 
 // Détecte le filet doré de la planche et renvoie la boîte à conserver.

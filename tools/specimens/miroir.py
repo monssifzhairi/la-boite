@@ -31,6 +31,19 @@ FONTS = {
 }
 _cache = {}
 
+# librsvg résout les familles par fontconfig, qui n'est pas installé ici : le
+# nom de famille sert de clé, il doit correspondre EXACTEMENT à celui du TTF.
+# « display600 » retombait sur DejaVu Sans, deux fois plus large que
+# Cormorant — d'où de faux débordements dans le miroir.
+FAMILLES = {
+    "display700": "Cormorant Garamond Light",
+    "display600": "Cormorant Garamond Light SemiBold",
+    "display400": "Cormorant Garamond Light SemiBold",
+    "body": "Source Serif 4",
+    "ui": "Jost",
+    "ui500": "Jost Medium",
+}
+
 
 def metriques(nom):
     if nom not in _cache:
@@ -87,7 +100,7 @@ def esc(t):
 def txt(x, y, s, taille, police="body", couleur=ENCRE, italique=False, spacing=0, ancre="start", poids="400"):
     style = ' font-style="italic"' if italique else ""
     return (
-        f'<text x="{x:.1f}" y="{y:.1f}" font-family="{police}" font-size="{taille:.1f}" '
+        f'<text x="{x:.1f}" y="{y:.1f}" font-family="{FAMILLES.get(police, police)}" font-size="{taille:.1f}" '
         f'font-weight="{poids}" fill="{couleur}" text-anchor="{ancre}"'
         f'{style} letter-spacing="{spacing}">{esc(s)}</text>'
     )

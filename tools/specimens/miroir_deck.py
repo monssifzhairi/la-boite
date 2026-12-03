@@ -17,7 +17,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from miroir import (  # noqa: E402
-    BORDEAUX, BORDURE, ENCRE, ENCREDOUX, EMERAUDE, IVOIRE, OR, ORPROFOND,
+    BORDEAUX, BORDURE, ENCRE, ENCREDOUX, EMERAUDE, FAMILLES, IVOIRE, OR, ORPROFOND,
     ancrage, couper, filet_or, largeur, surtitre, txt, esc,
 )
 
@@ -56,10 +56,51 @@ def planche_b64(fichier):
     return f'_planche_{fichier}.jpg'
 
 
+def position_xy(position):
+    """Traduit un `object-position` CSS (« 40% center », « 0% 100% ») en fractions."""
+    def val(t):
+        if t in ("center", None):
+            return 0.5
+        if t in ("left", "top"):
+            return 0.0
+        if t in ("right", "bottom"):
+            return 1.0
+        try:
+            return float(t.rstrip("%")) / 100
+        except ValueError:
+            return 0.5
+    parts = str(position).replace(",", " ").split()
+    if not parts:
+        return 0.5, 0.5
+    if len(parts) == 1:
+        return val(parts[0]), 0.5
+    return val(parts[0]), val(parts[1])
+
+
 def image(fichier, x, y, w, h, position="center", filet=True):
+    # `object-cover` + `object-position` : on rogne l'image au ratio du cadre
+    # en gardant le point d'ancrage demandé, puis on place ce résultat.
+    from PIL import Image as PILImage
+    cx_frac, cy_frac = position_xy(position)
+    src = PILImage.open(os.path.join(PLATES_DIR, f"{fichier}.jpg"))
+    sw, sh = src.size
+    ratio_h = w / h
+    if sw / sh > ratio_h:
+        # source plus large : on rogne à gauche/droite
+        nw = int(round(sh * ratio_h))
+        left = int(round((sw - nw) * cx_frac))
+        box = (left, 0, left + nw, sh)
+    else:
+        nh = int(round(sw / ratio_h))
+        top = int(round((sh - nh) * cy_frac))
+        box = (0, top, sw, top + nh)
+    src = src.crop(box).resize((int(w), int(h)), PILImage.LANCZOS)
+    # un nom unique par recadrage pour ne pas se marcher dessus
+    nom = f"_crop_{fichier}_{int(cx_frac*100)}_{int(cy_frac*100)}_{int(w)}x{int(h)}.png"
+    src.save(os.path.join(OUT, nom))
     out = [
         f'<image x="{x}" y="{y}" width="{w}" height="{h}" '
-        f'href="{planche_b64(fichier)}" preserveAspectRatio="xMidYMid slice"/>'
+        f'href="{nom}" preserveAspectRatio="none"/>'
     ]
     if filet:
         out.append(
@@ -99,7 +140,7 @@ def entete_titre(slide, x, y, largeur_max, taille_titre=62, part=True):
         out.append(txt(x, y + i * taille_titre * 0.99, l, taille_titre, "display700", BORDEAUX))
     y += (len(lignes) - 1) * taille_titre * 1.02 + taille_titre * 0.5
     out.append(filet_or(x, y))
-    y += 24
+    y += 38
     if slide.get("chapeau"):
         lignes = couper(slide["chapeau"], largeur_max, 29, "display600")
         for i, l in enumerate(lignes):
@@ -109,32 +150,41 @@ def entete_titre(slide, x, y, largeur_max, taille_titre=62, part=True):
 
 
 def points_liste(points, x, y, largeur_col, deux_colonnes=True):
+    # `max-w-[64rem]` : la grille ne prend jamais plus de 1 280 px
+    largeur_col = min(largeur_col, 1280)
+    """Une grille à deux colonnes, ligne par ligne : c'est le composant réel
+    (`grid-cols-2`), pas deux colonnes indépendantes. Une puce longue décale
+    la ligne entière, jamais la voisine.
+    """
     out = []
-    taille = 28
-    interligne = 36
-    gap = 12
+    taille = 32                      # lg:text-[1.6rem] à la racine de 20 px
+    interligne = 41
+    gap_y = 12
     colonnes = 2 if deux_colonnes else 1
-    larg = (largeur_col - 56) / colonnes
-    col_hauteurs = [0] * colonnes
-    for pt in points:
-        lignes = couper(pt["texte"], larg - 26, taille, "body")
-        c = col_hauteurs.index(min(col_hauteurs))
-        cx = x + c * (larg + 40)
-        cy = y + col_hauteurs[c]
-        out.append(
-            f'<rect x="{cx}" y="{cy-13}" width="10" height="10" fill="'
-            + (ORPROFOND if pt.get("interpretation") else BORDEAUX)
-            + f'" transform="rotate(45 {cx+5} {cy-8})"/>'
-        )
-        for i, l in enumerate(lignes):
-            out.append(txt(cx + 26, cy + i * interligne, l, taille, "body", ENCRE))
-        col_hauteurs[c] += len(lignes) * interligne + gap
-    return "\n".join(out), y + max(col_hauteurs)
+    gap_x = 70 if colonnes == 2 else 0   # gap-x-14 à la racine de 20 px
+    larg = (largeur_col - gap_x * (colonnes - 1)) / colonnes
+    rangees = [points[i : i + colonnes] for i in range(0, len(points), colonnes)]
+    cur_y = y
+    for rangee in rangees:
+        hauteur = 0
+        for c, pt in enumerate(rangee):
+            lignes = couper(pt["texte"], larg - 26, taille, "body")
+            cx = x + c * (larg + gap_x)
+            out.append(
+                f'<rect x="{cx}" y="{cur_y-13}" width="10" height="10" fill="'
+                + (ORPROFOND if pt.get("interpretation") else BORDEAUX)
+                + f'" transform="rotate(45 {cx+5} {cur_y-8})"/>'
+            )
+            for i, l in enumerate(lignes):
+                out.append(txt(cx + 26, cur_y + i * interligne, l, taille, "body", ENCRE))
+            hauteur = max(hauteur, len(lignes) * interligne)
+        cur_y += hauteur + gap_y
+    return "\n".join(out), cur_y
 
 
 def evenements(slide, x, y, largeur_max):
     out = []
-    taille, interligne = 24, 30
+    taille, interligne = 26, 32      # lg:text-[1.3rem]
     romains = ["I", "II", "III", "IV", "V", "VI"]
     for i, ev in enumerate(slide["evenements"]):
         lignes = couper(ev, largeur_max - 42, taille, "body")
@@ -165,11 +215,35 @@ def portee(slide, x, y, largeur_max):
     return "\n".join(out), y + 36 + len(lignes) * 29
 
 
+def ligne_ancrage_flux(slide, x, y, largeur_max):
+    """La ligne de sources telle qu'elle vit dans le composant : dans le flux,
+    juste sous le texte. Le rendu collé en bas de page n'existe pas."""
+    return ligne_ancrage(slide, x, y, largeur_max), y + 74
+
+
 def ligne_ancrage(slide, x, y, largeur_max):
     a = slide["ancrage"]
     out = [f'<line x1="{x}" y1="{y}" x2="{x+largeur_max}" y2="{y}" stroke="{BORDURE}" stroke-width="1"/>']
     out.append(ancrage(x, y + 22, a["nature"], a["sources"], a.get("reserve", "")))
     return "\n".join(out)
+
+
+def bord_droit(svg, slide_id):
+    """Contrôle horizontal : aucun texte ne doit sortir de la marge."""
+    import re as _re
+
+    for m in _re.finditer(r'<text([^>]*)>([^<]*)</text>', svg):
+        attrs, contenu = m.group(1), m.group(2)
+        if "text-anchor=\"end\"" in attrs or "text-anchor=\"middle\"" in attrs:
+            continue
+        x = float(_re.search(r'x="([-0-9.]+)"', attrs).group(1))
+        taille = float(_re.search(r'font-size="([0-9.]+)"', attrs).group(1))
+        police = _re.search(r'font-family="([^"]+)"', attrs).group(1)
+        cle = {v: k for k, v in FAMILLES.items()}.get(police, "body")
+        lon = largeur(contenu, taille, cle)
+        if x + lon > W - MARGE + 2:
+            alerte(slide_id, f"texte hors marge : « {contenu[:40]} » ({x+lon:.0f}px)")
+    return svg
 
 
 def pagination(numero, total, x=W - MARGE, y=H - 28):
@@ -182,43 +256,79 @@ def rendu_contenu(slide, numero, total):
     out = [entete(numero)]
 
     if plate and plate["mode"] == "bandeau":
-        # bandeau : titre en haut, gravure traversante, points dessous
-        y0 = 76
-        ent, y = entete_titre(slide, MARGE, y0 + 20, W - 2 * MARGE - 420, 60)
-        out.append(ent)
-        bandeau_h = 380
-        by = max(y + 24, 196)
-        out.append(image(plate["fichier"], MARGE, by, W - 2 * MARGE, bandeau_h))
-        leg, ly = legende(plate, MARGE, by + bandeau_h + 18, str(numero).zfill(2))
+        # bandeau : surtitre, titre, gravure traversante, puis les points
+        i0 = len(out)
+        y = 96
+        out.append(surtitre(MARGE, y, slide["partie"]))
+        y += 68
+        titre = slide["titre"]
+        for l in couper(titre, W - 2 * MARGE, 60, "display700"):
+            out.append(txt(MARGE, y, l, 60, "display700", BORDEAUX))
+            if largeur(l, 60, "display700") > W - 2 * MARGE:
+                alerte(slide["id"], f"titre trop large : « {l} »")
+            y += 64
+        out.append(filet_or(MARGE, y - 14))
+        y += 34
+        if slide.get("chapeau"):
+            y += 14
+            for l in couper(slide["chapeau"], W - 2 * MARGE, 28, "display600"):
+                out.append(txt(MARGE, y, l, 28, "display600", BORDEAUX, italique=True))
+                y += 34
+            y += 18
+        # cinq points ou plus : la planche cède de la hauteur au texte
+        # `dense` côté composant : cinq points ou plus, la planche cède 8 vh
+        bandeau_h = 281 if len(slide["points"]) > 4 else 356
+        by = y + 8
+        out.append(image(plate["fichier"], MARGE, by, W - 2 * MARGE, bandeau_h, plate.get("cadrage", "center")))
+        leg, ly = legende(plate, MARGE, by + bandeau_h + 16, str(numero).zfill(2))
         out.append(leg)
-        pts, py = points_liste(slide["points"], MARGE, ly + 44, W - 2 * MARGE)
+        pts, py = points_liste(slide["points"], MARGE, ly + 30, W - 2 * MARGE)
         out.append(pts)
-        if py > H - 96:
-            alerte(slide["id"], f"points sous l'ancrage : {py:.0f}px")
-        if py > H - 110:
-            alerte(slide["id"], f"débordement bas : points jusqu'à {py:.0f}px")
-        out.append(ligne_ancrage(slide, MARGE, H - 74, W - 2 * MARGE))
+        # on alerte sur la position réelle, une fois le bloc replacé
+        anc, ay = ligne_ancrage_flux(slide, MARGE, py + 22, W - 2 * MARGE)
+        out.append(anc)
+        # la page a un pied fixe : le bloc ne descend pas dans sa zone
+        # bloc = titre + gravure + points + ligne de sources : on le centre
+        # d'un seul tenant, comme le fait `justify-center` sur la colonne
+        haut = 96
+        # on ne remonte jamais au-dessus de la marge : le titre reste entier
+        dy = max((H - 128 - (ay - haut)) / 2 - haut, 60 - haut)
+        if ay + dy > H - 58:
+            alerte(slide["id"], f"points sous l'ancrage : {ay+dy:.0f}px")
+        if ay + dy > H - 52:
+            alerte(slide["id"], f"débordement bas : jusqu'à {ay+dy:.0f}px")
+        if abs(dy) > 1:
+            out[i0:] = [f'<g transform="translate(0,{dy:.1f})">'] + out[i0:] + ["</g>"]
         out.append(pagination(numero, total))
 
     elif plate:
         # demi-page : deux masses en vis-à-vis
-        col_gap = 80
+        col_gap = 96
         col_w = (W - 2 * MARGE - col_gap) / 2
         img_a_gauche = plate["papier"] == "droite"
         ix = MARGE if img_a_gauche else MARGE + col_w + col_gap
         tx = MARGE + col_w + col_gap if img_a_gauche else MARGE
-        ih = 540
+        # `h-[52vh]` du composant : 562 px, et la légende sous la planche
+        ih = 562
         iy = (H - ih) / 2 + 10
-        out.append(image(plate["fichier"], ix, iy, col_w, ih))
+        out.append(image(plate["fichier"], ix, iy, col_w, ih, plate.get("cadrage", "center")))
         out.append(legende(plate, ix, iy + ih + 20, str(numero).zfill(2), col_w)[0])
 
-        ent, y = entete_titre(slide, tx, 200, col_w, 58)
+        col_txt = col_w - 12
+        i0 = len(out)
+        y = 150
+        ent, y = entete_titre(slide, tx, y, col_txt, 56)
         out.append(ent)
-        pts, py = points_liste(slide["points"], tx, y + 44, col_w)
+        pts, py = points_liste(slide["points"], tx, y + 32, col_txt)
         out.append(pts)
-        if py > H - 110:
-            alerte(slide["id"], f"débordement : points jusqu'à {py:.0f}px")
-        out.append(ligne_ancrage(slide, tx, H - 74, col_w))
+        anc, ay = ligne_ancrage_flux(slide, tx, py + 20, col_txt)
+        out.append(anc)
+        if ay > H - 140:
+            alerte(slide["id"], f"débordement : jusqu'à {ay:.0f}px")
+        # `items-center` : le bloc entier (sources comprises) est centré
+        dy = (H - (ay - 150)) / 2 - 150
+        if abs(dy) > 1:
+            out[i0:] = [f'<g transform="translate(0,{dy:.1f})">'] + out[i0:] + ["</g>"]
         out.append(pagination(numero, total))
 
     else:
@@ -241,7 +351,7 @@ def rendu_chapitre(slide, numero, total):
 
     if plate and plate["mode"] == "pleine":
         # pleine page : gravure en fond, texte composé dans le papier
-        out.append(image(plate["fichier"], 0, 0, W, H, filet=False))
+        out.append(image(plate["fichier"], 0, 0, W, H, plate.get("cadrage", "center"), filet=False))
         texte_a_gauche = plate["papier"] == "gauche"
         col_w = W * 0.48
         tx = MARGE if texte_a_gauche else W - MARGE - col_w
@@ -301,11 +411,15 @@ def rendu_chapitre(slide, numero, total):
         for i, l in enumerate(ch):
             out.append(txt(W - MARGE, y0 + 34 + i * 32, l, 26, "display600", BORDEAUX, italique=True, ancre="end"))
         y += 26
-        by = y
-        bh = 300
-        out.append(image(plate["fichier"], MARGE, by, W - 2 * MARGE, bh))
-        out.append(legende(plate, MARGE, by + bh + 18, str(numero).zfill(2))[0])
-        y = by + bh + 44
+        # la gravure traverse la page juste sous le titre : les événements
+        # viennent après, comme dans la composition réelle
+        i0 = len(out)
+        by = y + 6
+        bh = 300 if len(slide["evenements"]) > 4 else 410
+        out.append(image(plate["fichier"], MARGE, by, W - 2 * MARGE, bh, plate.get("cadrage", "center")))
+        leg, ly = legende(plate, MARGE, by + bh + 16, str(numero).zfill(2))
+        out.append(leg)
+        y = ly + 26
 
         # événements en deux colonnes
         col_w = (W - 2 * MARGE - 80) / 2
@@ -320,48 +434,64 @@ def rendu_chapitre(slide, numero, total):
                 out.append(txt(cx + 42, cy + j * 30, l, 24, "body", ENCRE))
             maxy = max(maxy, cy + len(couper(ev, col_w - 42, 24, "body")) * 30)
         y = maxy + 26
-        port, y = portee(slide, MARGE, y + 14, W - 2 * MARGE - 200)
+        port, y = portee(slide, MARGE, y + 14, W - 2 * MARGE)
         out.append(port)
-        if y > H - 66:
-            alerte(slide["id"], f"débordement bas : à {y:.0f}px")
-        out.append(ligne_ancrage(slide, MARGE + 420, H - 60, W - 2 * MARGE - 420))
+        anc, ay = ligne_ancrage_flux(slide, MARGE, y + 16, W - 2 * MARGE)
+        out.append(anc)
+        # bloc centré sur la page, puis contrôlé à sa position finale
+        haut = 64                      # marge haute réelle
+        dy = (H - 76 - (ay - haut)) / 2 - haut
+        if ay + dy > H - 66:
+            alerte(slide["id"], f"débordement bas : à {ay+dy:.0f}px")
+        if abs(dy) > 1:
+            out[i0:] = [f'<g transform="translate(0,{dy:.1f})">'] + out[i0:] + ["</g>"]
         out.append(pagination(numero, total))
 
     else:
         # demi-page
-        col_gap = 72
+        col_gap = 96
         col_w = (W - 2 * MARGE - col_gap) / 2
         img_a_gauche = plate is None or plate["papier"] == "droite"
         ix = MARGE if img_a_gauche else MARGE + col_w + col_gap
         tx = MARGE + col_w + col_gap if img_a_gauche else MARGE
         ih = 520
-        iy = 130
+        iy = (H - ih) / 2
+        col_txt = col_w - 12
         if plate:
-            out.append(image(plate["fichier"], ix, iy, col_w, ih))
+            out.append(image(plate["fichier"], ix, iy, col_w, ih, plate.get("cadrage", "center")))
             out.append(legende(plate, ix, iy + ih + 18, str(numero).zfill(2), col_w)[0])
+        i0 = len(out)  # le bloc de texte commencera ici
         y = 168
         out.append(txt(tx, y, f"CHAPITRE {['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'][slide['chapitre']-1]}", 11, "ui500", BORDEAUX, spacing=3))
         out.append(txt(tx + 190, y, slide["sousTitre"].upper(), 13, "ui", ENCREDOUX, spacing=2.2))
         y += 48
-        for l in couper(titre, col_w, 56, "display700"):
+        for l in couper(titre, col_w - 12, 56, "display700"):
             out.append(txt(tx, y, l, 56, "display700", ENCRE))
             y += 58
         out.append(filet_or(tx, y - 12))
         y += 30
         if slide.get("chapeau"):
-            ch = couper(slide["chapeau"], col_w, 26, "display600")
+            ch = couper(slide["chapeau"], col_w - 12, 26, "display600")
+            for l in ch:
+                if largeur(l, 26, "display600") > col_w - 12:
+                    alerte(slide["id"], f"chapeau trop large : « {l} »")
             for i, l in enumerate(ch):
                 out.append(txt(tx, y + i * 32, l, 26, "display600", BORDEAUX, italique=True))
             y += len(ch) * 32 + 8
-        ev, y = evenements(slide, tx, y + 24, col_w)
+        ev, y = evenements(slide, tx, y + 24, col_w - 12)
         out.append(ev)
-        pers, y = personnages(slide, tx, y + 8, col_w)
+        pers, y = personnages(slide, tx, y + 8, col_w - 12)
         out.append(pers)
-        port, y = portee(slide, tx, y + 10, col_w)
+        port, y = portee(slide, tx, y + 10, col_w - 12)
         out.append(port)
-        if y > H - 60:
-            alerte(slide["id"], f"colonne trop haute : bas à {y:.0f}px")
-        out.append(ligne_ancrage(slide, tx, H - 58, col_w))
+        anc, ay = ligne_ancrage_flux(slide, tx, y + 16, col_w - 12)
+        out.append(anc)
+        if ay > H - 60:
+            alerte(slide["id"], f"colonne trop haute : bas à {ay:.0f}px")
+        # `items-center` : le bloc de texte est centré sur la hauteur de page
+        dy = (H - (ay - 168)) / 2 - 168
+        if abs(dy) > 1:
+            out[i0:] = [f'<g transform="translate(0,{dy:.1f})">'] + out[i0:] + ["</g>"]
         out.append(pagination(numero, total))
 
     out.append("</svg>")
@@ -378,7 +508,7 @@ def rendu_seuil(slide, numero, total):
         out.append("</svg>")
         return "\n".join(out)
 
-    out.append(image(plate["fichier"], 0, 0, W, H, filet=False))
+    out.append(image(plate["fichier"], 0, 0, W, H, plate.get("cadrage", "center"), filet=False))
     col_w = W * 0.5
     gauche = plate["papier"] == "gauche"
     x0 = 0 if gauche else W - col_w * 1.2
@@ -417,18 +547,58 @@ def rendu_seuil(slide, numero, total):
 
 
 def rendu_quiz(slide, numero, total):
+    """Quiz : colonne de travail à gauche, planche de manuel en marge."""
+    plate = PLATES.get(slide["id"])
     out = [entete(numero)]
-    out.append(surtitre(MARGE, 210, slide["partie"]))
-    y = 258
-    for l in couper(slide["titre"], W - 2 * MARGE, 52, "display700"):
-        out.append(txt(MARGE, y, l, 52, "display700", BORDEAUX))
-        y += 56
-    out.append(filet_or(MARGE, y))
+    pw = 520
+    pgap = 56
+    tx = MARGE
+    tw = W - 2 * MARGE - pw - pgap
+    if plate:
+        px = W - MARGE - pw
+        ph = 660
+        py = (H - ph) / 2
+        out.append(image(plate["fichier"], px, py, pw, ph, plate.get("cadrage", "center")))
+        out.append(legende(plate, px, py + ph + 18, str(numero).zfill(2), pw)[0])
+
+    i0 = len(out)
+    # en-tête du composant : ornement + « Quiz · 1 / 8 » à gauche, boutons à droite
+    y = 150
+    out.append(f'<circle cx="{tx+8}" cy="{y-5}" r="5" fill="{ORPROFOND}"/>')
+    out.append(txt(tx + 26, y, "QUIZ · 1 / 8", 14, "ui500", ORPROFOND, spacing=3))
+    for j, lab in enumerate(["← Précédente", "Suivante →"]):
+        bw = 150
+        bx = tx + tw - (2 - j) * (bw + 8)
+        out.append(f'<rect x="{bx}" y="{y-24}" width="{bw}" height="34" rx="4" fill="none" stroke="{BORDURE}"/>')
+        out.append(txt(bx + bw / 2, y - 2, lab, 14, "ui", ENCREDOUX, ancre="middle"))
     y += 40
-    for l in couper(slide["chapeau"], 900, 21, "display600"):
-        out.append(txt(MARGE, y, l, 21, "display600", ENCREDOUX, italique=True))
-        y += 27
-    out.append(txt(MARGE, H - 90, "Question 1 sur 8  ·  la réponse n'apparaît qu'après validation", 13, "ui", ENCREDOUX))
+    out.append(txt(tx, y, slide["titre"].upper(), 12, "ui", ENCREDOUX, spacing=2.4))
+    y += 46
+    question = "Qui raconte l'histoire ?"
+    for l in couper(question, tw - 40, 34, "display700"):
+        out.append(txt(tx, y, l, 34, "display700", BORDEAUX))
+        y += 40
+    y += 20
+    for i, prop in enumerate(["Ahmed Sefrioui, adulte", "Sidi Mohammed, un enfant de six ans", "Lalla Zoubida, sa mère", "Un narrateur extérieur"]):
+        c, r = i % 2, i // 2
+        bw = (tw - 16) / 2
+        bx = tx + c * (bw + 16)
+        by = y + r * 84
+        out.append(f'<rect x="{bx}" y="{by}" width="{bw}" height="68" rx="8" fill="{IVOIRE}" stroke="{BORDURE}"/>')
+        out.append(f'<circle cx="{bx+34}" cy="{by+34}" r="17" fill="#efe6d2"/>')
+        out.append(txt(bx + 34, by + 40, "abcd"[i].upper(), 15, "ui500", BORDEAUX, ancre="middle"))
+        ligne = prop if largeur(prop, 20, "body") <= bw - 90 else prop.split(",")[0]
+        out.append(txt(bx + 64, by + 39, ligne, 20, "body", ENCRE))
+    y += 2 * 84 + 8
+    out.append(f'<line x1="{tx}" y1="{y}" x2="{tx+tw}" y2="{y}" stroke="{BORDURE}"/>')
+    y += 44
+    out.append(f'<rect x="{tx}" y="{y-26}" width="250" height="42" rx="4" fill="{BORDEAUX}"/>')
+    out.append(txt(tx + 18, y + 1, "Révéler la réponse", 18, "ui500", IVOIRE))
+    y += 52
+    out.append(txt(tx, y, slide["chapeau"], 13, "ui", ENCREDOUX))
+    dy = (H - (y - 150)) / 2 - 150
+    if dy > 1:
+        out[i0:] = [f'<g transform="translate(0,{dy:.1f})">'] + out[i0:] + ["</g>"]
     out.append(pagination(numero, total))
     out.append("</svg>")
     return "\n".join(out)
@@ -448,6 +618,7 @@ def main():
         else:
             svg = rendu_contenu(slide, numero, total)
 
+        svg = bord_droit(svg, slide["id"])
         nom = f"{numero:02d}-{slide['id']}"
         with open(os.path.join(OUT, f"{nom}.svg"), "w", encoding="utf-8") as f:
             f.write(svg)
@@ -462,6 +633,24 @@ def main():
                 shutil.copyfile(src, dst)
 
     print(f"{total} SVG écrits dans {OUT}")
+    # --- controle de collision : legende de planche vs colonne de texte
+    for slide in SLIDES:
+        plate = PLATES.get(slide["id"])
+        if not plate or plate["mode"] == "pleine":
+            continue
+        col_gap = 96
+        col_w = (W - 2 * MARGE - col_gap) / 2
+        img_a_gauche = plate["papier"] == "right" or plate["papier"] == "droite"
+        if slide["type"] == "contenu" and plate["mode"] == "demi":
+            ix = MARGE if img_a_gauche else MARGE + col_w + col_gap
+            # la legende est coupee a la largeur de l'image
+            texte = f"Planche {slide['numero']:02d} — {plate['legende']}"
+            from miroir import largeur as _largeur
+
+            if _largeur(texte, 15.5, "display600") > col_w:
+                PROBLEMES.append(
+                    (slide["id"], f"légende trop longue : {_largeur(texte, 15.5, 'display600'):.0f}px pour {col_w:.0f}px")
+                )
     if PROBLEMES:
         print("\nPoints de vigilance :")
         for sid, msg in PROBLEMES:

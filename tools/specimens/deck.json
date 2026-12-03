@@ -977,10 +977,10 @@
   },
   "chapitre-4": {
    "fichier": "s10-desapparition",
-   "mode": "bandeau",
+   "mode": "demi",
    "legende": "Une porte entrouverte, une babouche oubliée.",
    "papier": "droite",
-   "cadrage": "40% center"
+   "cadrage": "35% center"
   },
   "chapitre-8": {
    "fichier": "lampe",
@@ -1036,7 +1036,7 @@
    "mode": "pleine",
    "legende": "Le père revenu, la boîte rouverte.",
    "papier": "gauche",
-   "cadrage": "80% center"
+   "cadrage": "center"
   },
   "chronologie": {
    "fichier": "chronologie",
@@ -1064,6 +1064,27 @@
    "mode": "demi",
    "legende": "L'imaginaire : la boîte comme passage entre deux mondes.",
    "papier": "gauche",
+   "cadrage": "center"
+  },
+  "analyse": {
+   "fichier": "analyse",
+   "mode": "demi",
+   "legende": "Trois objets, trois entrées : le livre, la lampe, les bracelets.",
+   "papier": "gauche",
+   "cadrage": "88% center"
+  },
+  "quiz": {
+   "fichier": "quiz",
+   "mode": "demi",
+   "legende": "La salle du msid, la tablette et les calames.",
+   "papier": "gauche",
+   "cadrage": "18% center"
+  },
+  "conclusion": {
+   "fichier": "conclusion",
+   "mode": "pleine",
+   "legende": "La boîte rouverte : ce qu'un enfant y garde ne se referme pas.",
+   "papier": "droite",
    "cadrage": "center"
   }
  }

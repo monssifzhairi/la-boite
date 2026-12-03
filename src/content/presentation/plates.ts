@@ -110,10 +110,10 @@ export const PLATES: Record<string, PlateSpec> = {
   },
   "chapitre-4": {
     fichier: "s10-desapparition",
-    mode: "bandeau",
+    mode: "demi",
     legende: "Une porte entrouverte, une babouche oubliée.",
     papier: "droite",
-    cadrage: "40% center",
+    cadrage: "35% center",
   },
   "chapitre-8": {
     fichier: "lampe",
@@ -167,7 +167,6 @@ export const PLATES: Record<string, PlateSpec> = {
     mode: "pleine",
     legende: "Le père revenu, la boîte rouverte.",
     papier: "gauche",
-    cadrage: "80% center",
   },
   chronologie: {
     fichier: "chronologie",
@@ -193,13 +192,27 @@ export const PLATES: Record<string, PlateSpec> = {
     legende: "L'imaginaire : la boîte comme passage entre deux mondes.",
     papier: "gauche",
   },
+  analyse: {
+    fichier: "analyse",
+    mode: "demi",
+    legende: "Trois objets, trois entrées : le livre, la lampe, les bracelets.",
+    papier: "gauche",
+    cadrage: "88% center",
+  },
+  quiz: {
+    fichier: "quiz",
+    mode: "demi",
+    legende: "La salle du msid, la tablette et les calames.",
+    papier: "gauche",
+    cadrage: "18% center",
+  },
+  conclusion: {
+    fichier: "conclusion",
+    mode: "pleine",
+    legende: "La boîte rouverte : ce qu'un enfant y garde ne se referme pas.",
+    papier: "droite",
+  },
 };
-
-/*
-  Reste à produire : `analyse` (trois objets, trois entrées) et `quiz`
-  (la salle de classe au msid). En leur absence, ces deux diapositives
-  gardent la mise en page sobre d'origine — la dégradation est propre.
-*/
 
 /** Toutes les diapositives ont une planche : ce total doit valoir 25. */
 export const PLATES_ATTENDUES = 25;

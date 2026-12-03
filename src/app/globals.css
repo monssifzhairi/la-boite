@@ -126,7 +126,7 @@
     sans défilement.
   */
   .presentation-root {
-    font-size: clamp(17px, 2.1vh, 24px);
+    font-size: clamp(18px, 2.1vh, 24px);
   }
 
   @media (min-width: 1280px) and (min-height: 900px) {

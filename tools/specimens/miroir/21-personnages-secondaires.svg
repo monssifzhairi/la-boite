@@ -1,29 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
 <rect width="1920" height="1080" fill="#f7f1e3"/>
 
-<text x="76.0" y="96.0" font-family="ui500" font-size="11.0" font-weight="400" fill="#7d6314" text-anchor="start" letter-spacing="2.6">PERSONNAGES ET RELATIONS</text>
-
-<text x="76.0" y="142.8" font-family="display700" font-size="60.0" font-weight="400" fill="#5e1224" text-anchor="start" letter-spacing="0">Le quartier, un second cercle</text>
-<rect x="76" y="172.8" width="220" height="1.4" fill="#c9a227"/>
-<rect x="76" y="176.8" width="150" height="1" fill="#c9a227" opacity="0.5"/>
-<text x="76.0" y="196.8" font-family="display600" font-size="29.0" font-weight="400" fill="#5e1224" text-anchor="start" font-style="italic" letter-spacing="0">Voisins, amie et maître d'école forment le réseau du roman.</text>
-<image x="76" y="238.8" width="1768" height="380" href="_planche_quartier.jpg" preserveAspectRatio="xMidYMid slice"/>
-<rect x="76" y="238.8" width="1768" height="380" fill="none" stroke="#17120e" stroke-width="1" opacity="0.55"/>
-<rect x="81" y="243.8" width="1758" height="370" fill="none" stroke="#17120e" stroke-width="0.6" opacity="0.3"/>
-<text x="76.0" y="636.8" font-family="display600" font-size="15.5" font-weight="400" fill="#4d443a" text-anchor="start" font-style="italic" letter-spacing="0">Planche 21 — Dar Chouafa : le puits de lumière et le chant des voisinages.</text>
-<rect x="76.0" y="687.8" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 692.8)"/>
-<text x="102.0" y="700.8" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Lalla Kenza : la voyante du rez-de-chaussée.</text>
-<rect x="972.0" y="687.8" width="10" height="10" fill="#5e1224" transform="rotate(45 977.0 692.8)"/>
-<text x="998.0" y="700.8" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Driss El Aouad, Rahma et Zineb : la famille du premier étage.</text>
-<rect x="76.0" y="735.8" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 740.8)"/>
-<text x="102.0" y="748.8" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Fatma Bziouya et Allal : les voisins du deuxième étage.</text>
-<rect x="972.0" y="735.8" width="10" height="10" fill="#5e1224" transform="rotate(45 977.0 740.8)"/>
-<text x="998.0" y="748.8" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Lalla Aïcha : l'amie et ancienne voisine de la mère.</text>
-<rect x="76.0" y="783.8" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 788.8)"/>
-<text x="102.0" y="796.8" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Le fqih : le maître du msid, sévère et craint.</text>
-<line x1="76" y1="1006" x2="1844" y2="1006" stroke="#d9cdb2" stroke-width="1"/>
-<rect x="76" y="1019" width="52" height="14" fill="#1e4d3b"/>
-<text x="81.0" y="1029.0" font-family="ui500" font-size="8.5" font-weight="400" fill="#f7f1e3" text-anchor="start" letter-spacing="1.2">Fait</text>
-<text x="156.0" y="1029.0" font-family="ui" font-size="9.5" font-weight="400" fill="#4d443a" text-anchor="start" letter-spacing="0">Sources : S2, S4</text>
-<text x="1844.0" y="1052.0" font-family="ui" font-size="15.0" font-weight="400" fill="#4d443a" text-anchor="end" letter-spacing="1.5">21 / 25</text>
+<g transform="translate(0,-36.0)">
+<text x="76.0" y="96.0" font-family="Jost Medium" font-size="11.0" font-weight="400" fill="#7d6314" text-anchor="start" letter-spacing="2.6">PERSONNAGES ET RELATIONS</text>
+<text x="76.0" y="164.0" font-family="Cormorant Garamond Light" font-size="60.0" font-weight="400" fill="#5e1224" text-anchor="start" letter-spacing="0">Le quartier, un second cercle</text>
+<rect x="76" y="214" width="220" height="1.4" fill="#c9a227"/>
+<rect x="76" y="218" width="150" height="1" fill="#c9a227" opacity="0.5"/>
+<text x="76.0" y="276.0" font-family="Cormorant Garamond Light SemiBold" font-size="28.0" font-weight="400" fill="#5e1224" text-anchor="start" font-style="italic" letter-spacing="0">Voisins, amie et maître d'école forment le réseau du roman.</text>
+<image x="76" y="336" width="1768" height="281" href="_crop_quartier_50_50_1768x281.png" preserveAspectRatio="none"/>
+<rect x="76" y="336" width="1768" height="281" fill="none" stroke="#17120e" stroke-width="1" opacity="0.55"/>
+<rect x="81" y="341" width="1758" height="271" fill="none" stroke="#17120e" stroke-width="0.6" opacity="0.3"/>
+<text x="76.0" y="633.0" font-family="Cormorant Garamond Light SemiBold" font-size="15.5" font-weight="400" fill="#4d443a" text-anchor="start" font-style="italic" letter-spacing="0">Planche 21 — Dar Chouafa : le puits de lumière et le chant des voisinages.</text>
+<rect x="76.0" y="670" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 675)"/>
+<text x="102.0" y="683.0" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Lalla Kenza : la voyante du</text>
+<text x="102.0" y="724.0" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">rez-de-chaussée.</text>
+<rect x="751.0" y="670" width="10" height="10" fill="#5e1224" transform="rotate(45 756.0 675)"/>
+<text x="777.0" y="683.0" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Driss El Aouad, Rahma et Zineb : la</text>
+<text x="777.0" y="724.0" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">famille du premier étage.</text>
+<rect x="76.0" y="764" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 769)"/>
+<text x="102.0" y="777.0" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Fatma Bziouya et Allal : les voisins du</text>
+<text x="102.0" y="818.0" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">deuxième étage.</text>
+<rect x="751.0" y="764" width="10" height="10" fill="#5e1224" transform="rotate(45 756.0 769)"/>
+<text x="777.0" y="777.0" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Lalla Aïcha : l'amie et ancienne</text>
+<text x="777.0" y="818.0" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">voisine de la mère.</text>
+<rect x="76.0" y="858" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 863)"/>
+<text x="102.0" y="871.0" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Le fqih : le maître du msid, sévère et</text>
+<text x="102.0" y="912.0" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">craint.</text>
+<line x1="76" y1="987" x2="1844" y2="987" stroke="#d9cdb2" stroke-width="1"/>
+<rect x="76" y="1000" width="52" height="14" fill="#1e4d3b"/>
+<text x="81.0" y="1010.0" font-family="Jost Medium" font-size="8.5" font-weight="400" fill="#f7f1e3" text-anchor="start" letter-spacing="1.2">Fait</text>
+<text x="156.0" y="1010.0" font-family="Jost" font-size="9.5" font-weight="400" fill="#4d443a" text-anchor="start" letter-spacing="0">Sources : S2, S4</text>
+</g>
+<text x="1844.0" y="1052.0" font-family="Jost" font-size="15.0" font-weight="400" fill="#4d443a" text-anchor="end" letter-spacing="1.5">21 / 25</text>
 </svg>

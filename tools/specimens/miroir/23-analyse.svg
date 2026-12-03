@@ -1,28 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
 <rect width="1920" height="1080" fill="#f7f1e3"/>
 
-<text x="76.0" y="150.0" font-family="ui500" font-size="11.0" font-weight="400" fill="#7d6314" text-anchor="start" letter-spacing="2.6">THÈMES ET ANALYSE</text>
+<image x="1008.0" y="269.0" width="836.0" height="562" href="_crop_analyse_88_50_836x562.png" preserveAspectRatio="none"/>
+<rect x="1008.0" y="269.0" width="836.0" height="562" fill="none" stroke="#17120e" stroke-width="1" opacity="0.55"/>
+<rect x="1013.0" y="274.0" width="826.0" height="552" fill="none" stroke="#17120e" stroke-width="0.6" opacity="0.3"/>
+<text x="1008.0" y="851.0" font-family="Cormorant Garamond Light SemiBold" font-size="15.5" font-weight="400" fill="#4d443a" text-anchor="start" font-style="italic" letter-spacing="0">Planche 23 — Trois objets, trois entrées : le livre, la lampe, les bracelets.</text>
+<g transform="translate(0,60.7)">
+<text x="76.0" y="150.0" font-family="Jost Medium" font-size="11.0" font-weight="400" fill="#7d6314" text-anchor="start" letter-spacing="2.6">THÈMES ET ANALYSE</text>
 
-<text x="76.0" y="184.3" font-family="display700" font-size="44.0" font-weight="400" fill="#5e1224" text-anchor="start" letter-spacing="0">La voix, le temps, les objets</text>
-<rect x="76" y="206.32" width="220" height="1.4" fill="#c9a227"/>
-<rect x="76" y="210.32" width="150" height="1" fill="#c9a227" opacity="0.5"/>
-<text x="76.0" y="230.3" font-family="display600" font-size="29.0" font-weight="400" fill="#5e1224" text-anchor="start" font-style="italic" letter-spacing="0">Trois entrées d'analyse : qui raconte, quand, et par quels symboles.</text>
-<rect x="76.0" y="275.32" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 280.32)"/>
-<text x="102.0" y="288.3" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Focalisation interne : tout passe par le regard de l'enfant.</text>
-<rect x="972.0" y="275.32" width="10" height="10" fill="#7d6314" transform="rotate(45 977.0 280.32)"/>
-<text x="998.0" y="288.3" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Récit rétrospectif : un adulte se souvient de son enfance.</text>
-<rect x="76.0" y="323.32" width="10" height="10" fill="#7d6314" transform="rotate(45 81.0 328.32)"/>
-<text x="102.0" y="336.3" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">La boîte : mémoire, refuge, monde imaginaire.</text>
-<rect x="972.0" y="323.32" width="10" height="10" fill="#7d6314" transform="rotate(45 977.0 328.32)"/>
-<text x="998.0" y="336.3" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">La lampe à pétrole : le progrès qui entre dans la maison.</text>
-<rect x="76.0" y="371.32" width="10" height="10" fill="#7d6314" transform="rotate(45 81.0 376.32)"/>
-<text x="102.0" y="384.3" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Les bracelets : la superstition qui scelle le malheur.</text>
-<rect x="972.0" y="371.32" width="10" height="10" fill="#5e1224" transform="rotate(45 977.0 376.32)"/>
-<text x="998.0" y="384.3" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Style : phrases simples, oralité, mots arabes expliqués.</text>
-<line x1="76" y1="1006" x2="1844" y2="1006" stroke="#d9cdb2" stroke-width="1"/>
-<rect x="76" y="1019" width="74" height="14" fill="#5e1224"/>
-<text x="81.0" y="1029.0" font-family="ui500" font-size="8.5" font-weight="400" fill="#f7f1e3" text-anchor="start" letter-spacing="1.2">Analyse</text>
-<text x="156.0" y="1029.0" font-family="ui" font-size="9.5" font-weight="400" fill="#4d443a" text-anchor="start" letter-spacing="0">Sources : S2, S6, S10</text>
-<text x="156.0" y="1042.0" font-family="ui" font-size="9.5" font-weight="400" fill="#4d443a" text-anchor="start" font-style="italic" letter-spacing="0">Analyse personnelle fondée sur les sources ; aucune citation n'est reproduite.</text>
-<text x="1844.0" y="1052.0" font-family="ui" font-size="15.0" font-weight="400" fill="#4d443a" text-anchor="end" letter-spacing="1.5">23 / 25</text>
+<text x="76.0" y="193.7" font-family="Cormorant Garamond Light" font-size="56.0" font-weight="400" fill="#5e1224" text-anchor="start" letter-spacing="0">La voix, le temps, les objets</text>
+<rect x="76" y="221.68" width="220" height="1.4" fill="#c9a227"/>
+<rect x="76" y="225.68" width="150" height="1" fill="#c9a227" opacity="0.5"/>
+<text x="76.0" y="259.7" font-family="Cormorant Garamond Light SemiBold" font-size="29.0" font-weight="400" fill="#5e1224" text-anchor="start" font-style="italic" letter-spacing="0">Trois entrées d'analyse : qui raconte, quand, et par quels symboles.</text>
+<rect x="76.0" y="296.68" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 301.68)"/>
+<text x="102.0" y="309.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Focalisation interne :</text>
+<text x="102.0" y="350.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">tout passe par le</text>
+<text x="102.0" y="391.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">regard de l'enfant.</text>
+<rect x="523.0" y="296.68" width="10" height="10" fill="#7d6314" transform="rotate(45 528.0 301.68)"/>
+<text x="549.0" y="309.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Récit rétrospectif : un</text>
+<text x="549.0" y="350.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">adulte se souvient de</text>
+<text x="549.0" y="391.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">son enfance.</text>
+<rect x="76.0" y="431.68" width="10" height="10" fill="#7d6314" transform="rotate(45 81.0 436.68)"/>
+<text x="102.0" y="444.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">La boîte : mémoire,</text>
+<text x="102.0" y="485.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">refuge, monde</text>
+<text x="102.0" y="526.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">imaginaire.</text>
+<rect x="523.0" y="431.68" width="10" height="10" fill="#7d6314" transform="rotate(45 528.0 436.68)"/>
+<text x="549.0" y="444.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">La lampe à pétrole : le</text>
+<text x="549.0" y="485.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">progrès qui entre dans</text>
+<text x="549.0" y="526.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">la maison.</text>
+<rect x="76.0" y="566.6800000000001" width="10" height="10" fill="#7d6314" transform="rotate(45 81.0 571.6800000000001)"/>
+<text x="102.0" y="579.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Les bracelets : la</text>
+<text x="102.0" y="620.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">superstition qui scelle</text>
+<text x="102.0" y="661.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">le malheur.</text>
+<rect x="523.0" y="566.6800000000001" width="10" height="10" fill="#5e1224" transform="rotate(45 528.0 571.6800000000001)"/>
+<text x="549.0" y="579.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Style : phrases</text>
+<text x="549.0" y="620.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">simples, oralité, mots</text>
+<text x="549.0" y="661.7" font-family="Source Serif 4" font-size="32.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">arabes expliqués.</text>
+<line x1="76" y1="734.6800000000001" x2="900.0" y2="734.6800000000001" stroke="#d9cdb2" stroke-width="1"/>
+<rect x="76" y="747.6800000000001" width="74" height="14" fill="#5e1224"/>
+<text x="81.0" y="757.7" font-family="Jost Medium" font-size="8.5" font-weight="400" fill="#f7f1e3" text-anchor="start" letter-spacing="1.2">Analyse</text>
+<text x="156.0" y="757.7" font-family="Jost" font-size="9.5" font-weight="400" fill="#4d443a" text-anchor="start" letter-spacing="0">Sources : S2, S6, S10</text>
+<text x="156.0" y="770.7" font-family="Jost" font-size="9.5" font-weight="400" fill="#4d443a" text-anchor="start" font-style="italic" letter-spacing="0">Analyse personnelle fondée sur les sources ; aucune citation n'est reproduite.</text>
+</g>
+<text x="1844.0" y="1052.0" font-family="Jost" font-size="15.0" font-weight="400" fill="#4d443a" text-anchor="end" letter-spacing="1.5">23 / 25</text>
 </svg>

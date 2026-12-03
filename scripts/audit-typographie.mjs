@@ -35,11 +35,11 @@ function verifier(nom, condition, detail) {
 /* 1. Modèle de hauteur : racine CSS, corps de texte, largeur utile     */
 /* ------------------------------------------------------------------ */
 
-const clamp = css.match(/font-size:\s*clamp\(17px,\s*2\.1vh,\s*24px\)/);
+const clamp = css.match(/font-size:\s*clamp\(18px,\s*2\.1vh,\s*24px\)/);
 verifier(
   "La racine typographique du deck suit la hauteur de l'écran",
   Boolean(clamp),
-  clamp ? "clamp(17px, 2.1vh, 24px)" : "règle absente"
+  clamp ? "clamp(18px, 2.1vh, 24px)" : "règle absente"
 );
 
 verifier(
@@ -58,18 +58,27 @@ function racinePour(hauteur, largeur) {
   if (largeur >= 1280 && hauteur >= 900) {
     return Math.min(Math.max(20, 0.023 * hauteur), 26);
   }
-  return Math.min(Math.max(17, 0.021 * hauteur), 24);
+  return Math.min(Math.max(18, 0.021 * hauteur), 24);
 }
 
+const CORPS_LG = 1.6; // lg:text-[1.6rem] — corps des points en projection
+const CORPS_SM = 1.4; // text-[1.4rem] brut
+const EVT_LG = 1.3; // lg:text-[1.3rem] — événements de chapitre
+
 verifier(
-  "Le corps des points est déclaré à 2 rem sur grand écran",
-  /lg:text-\[2rem\]/.test(slideView),
-  "lg:text-[2rem]"
+  "Le corps des points est déclaré en 1,6 rem sur grand écran",
+  new RegExp(`lg:text-\\[${CORPS_LG}rem\\]`).test(slideView),
+  `lg:text-[${CORPS_LG}rem]`
 );
 verifier(
-  "Les événements de chapitre sont déclarés à 2,2 rem sur grand écran",
-  /lg:text-\[2\.2rem\]/.test(slideView),
-  "lg:text-[2.2rem]"
+  "Le corps des points est déclaré en 1,4 rem",
+  /text-\[1\.4rem\]/.test(slideView),
+  "text-[1.4rem]"
+);
+verifier(
+  "Les événements de chapitre sont déclarés en 1,3 rem sur grand écran",
+  new RegExp(`lg:text-\\[${EVT_LG}rem\\]`).test(slideView),
+  `lg:text-[${EVT_LG}rem]`
 );
 
 const ecrans = [
@@ -80,7 +89,8 @@ const ecrans = [
 
 for (const e of ecrans) {
   const racine = racinePour(e.h, e.l);
-  const corps = (e.l >= 1024 ? 2 : 1.75) * racine;
+  // corps réel déclaré : text-[1.4rem] puis lg:text-[1.6rem]
+  const corps = (e.l >= 1024 ? 1.6 : 1.4) * racine;
   verifier(
     `Corps de texte lisible sur ${e.nom}`,
     corps >= e.seuil,
@@ -110,7 +120,7 @@ function hauteurChapitre(bloc, racine = 20.5) {
   const evts = evenementsDe(bloc);
   const chapeau = (bloc.match(/chapeau: "([^"]+)/) ?? [])[1] ?? "";
 
-  const corpsEvt = 2.2 * racine;       // lg:text-[2.2rem]
+  const corpsEvt = 1.3 * racine;       // lg:text-[1.3rem]
   const corpsTitre = 3 * racine;       // lg:text-5xl
   const corpsChapeau = 1.6 * racine;   // lg:text-[1.6rem]
   const colonne = 820;                 // 2/3 de max-w-7xl (1280 px)

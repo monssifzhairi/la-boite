@@ -129,22 +129,32 @@ function DemiPage({
 function Bandeau({
   plate,
   numero,
+  entete,
   children,
+  dense = false,
   className,
 }: {
   plate: NonNullable<ReturnType<typeof getPlate>>;
   numero?: string;
+  /** Titre de la page : la planche vient juste après, comme dans un livre. */
+  entete: React.ReactNode;
   children: React.ReactNode;
+  /** Cinq points ou plus : la planche cède un peu de hauteur au texte. */
+  dense?: boolean;
   className?: string;
 }) {
   return (
     <article className={cx("flex w-full max-w-[118rem] flex-1 flex-col justify-center py-2 [&>ul]:mt-4", className)}>
-      {children}
+      {entete}
       <Plate
         plate={plate}
         numero={numero}
-        className="mt-4 h-[34vh] max-h-[24rem] min-h-40 w-full shrink-0 [&>figcaption]:mt-1.5"
+        className={cx(
+          "mt-4 min-h-40 w-full shrink-0 [&>figcaption]:mt-1.5",
+          dense ? "h-[26vh] max-h-[18rem]" : "h-[33vh] max-h-[23rem]"
+        )}
       />
+      {children}
     </article>
   );
 }
@@ -189,7 +199,7 @@ function SlideContenuView({
               point.interpretation ? "bg-or-profond/70" : "bg-bordeaux"
             )}
           />
-          <span className="min-w-0 font-body text-[1.28rem] leading-snug text-encre lg:text-[1.45rem]">
+          <span className="min-w-0 font-body text-[1.4rem] leading-snug text-encre lg:text-[1.6rem]">
             {point.texte}
           </span>
         </li>
@@ -199,8 +209,7 @@ function SlideContenuView({
 
   if (plate && plate.mode === "bandeau") {
     return (
-      <Bandeau plate={plate} numero={numero}>
-        {entete}
+      <Bandeau plate={plate} numero={numero} entete={entete} dense={slide.points.length > 4}>
         {points}
         <AncrageLigne ancrage={slide.ancrage} />
       </Bandeau>
@@ -267,7 +276,7 @@ function SlideChapitreView({
             <span aria-hidden="true" className="mt-[0.15em] min-w-5 font-ui text-[0.72rem] text-or-profond">
               {toRoman(i + 1)}
             </span>
-            <span className="font-body text-[1.1rem] leading-snug text-encre lg:text-[1.24rem]">{ev}</span>
+            <span className="font-body text-[1.16rem] leading-snug text-encre lg:text-[1.3rem]">{ev}</span>
           </li>
         ))}
       </ol>
@@ -316,14 +325,12 @@ function SlideChapitreView({
 
   if (plate && plate.mode === "bandeau") {
     return (
-      <Bandeau plate={plate} numero={String(slide.chapitre).padStart(2, "0")}>
-        <div className="grid gap-x-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]">
-          <div>
-            {entete}
-            <div className="mt-4 grid grid-cols-2 gap-x-8">{/* événements en deux colonnes */}</div>
-          </div>
-          <div className="hidden lg:block">{/* réserve : la bande porte le texte à droite */}</div>
-        </div>
+      <Bandeau
+        plate={plate}
+        numero={String(slide.chapitre).padStart(2, "0")}
+        entete={<div className="max-w-[70rem]">{entete}</div>}
+        dense={slide.evenements.length > 4}
+      >
         {corps}
       </Bandeau>
     );
