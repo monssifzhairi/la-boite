@@ -3,22 +3,22 @@
 
 <text x="76.0" y="150.0" font-family="ui500" font-size="11.0" font-weight="400" fill="#7d6314" text-anchor="start" letter-spacing="2.6">THÈMES ET ANALYSE</text>
 
-<text x="76.0" y="184.0" font-family="display700" font-size="44.0" font-weight="400" fill="#5e1224" text-anchor="start" letter-spacing="0">La voix, le temps, les objets</text>
-<rect x="76" y="206.0" width="220" height="1.4" fill="#c9a227"/>
-<rect x="76" y="210.0" width="150" height="1" fill="#c9a227" opacity="0.5"/>
-<text x="76.0" y="230.0" font-family="display600" font-size="29.0" font-weight="400" fill="#5e1224" text-anchor="start" font-style="italic" letter-spacing="0">Trois entrées d'analyse : qui raconte, quand, et par quels symboles.</text>
-<rect x="76.0" y="275.0" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 280.0)"/>
-<text x="102.0" y="288.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Focalisation interne : tout passe par le regard de l'enfant.</text>
-<rect x="980.0" y="275.0" width="10" height="10" fill="#7d6314" transform="rotate(45 985.0 280.0)"/>
-<text x="1006.0" y="288.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Récit rétrospectif : un adulte se souvient de son enfance.</text>
-<rect x="76.0" y="323.0" width="10" height="10" fill="#7d6314" transform="rotate(45 81.0 328.0)"/>
-<text x="102.0" y="336.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">La boîte : mémoire, refuge, monde imaginaire.</text>
-<rect x="980.0" y="323.0" width="10" height="10" fill="#7d6314" transform="rotate(45 985.0 328.0)"/>
-<text x="1006.0" y="336.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">La lampe à pétrole : le progrès qui entre dans la maison.</text>
-<rect x="76.0" y="371.0" width="10" height="10" fill="#7d6314" transform="rotate(45 81.0 376.0)"/>
-<text x="102.0" y="384.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Les bracelets : la superstition qui scelle le malheur.</text>
-<rect x="980.0" y="371.0" width="10" height="10" fill="#5e1224" transform="rotate(45 985.0 376.0)"/>
-<text x="1006.0" y="384.0" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Style : phrases simples, oralité, mots arabes expliqués.</text>
+<text x="76.0" y="184.3" font-family="display700" font-size="44.0" font-weight="400" fill="#5e1224" text-anchor="start" letter-spacing="0">La voix, le temps, les objets</text>
+<rect x="76" y="206.32" width="220" height="1.4" fill="#c9a227"/>
+<rect x="76" y="210.32" width="150" height="1" fill="#c9a227" opacity="0.5"/>
+<text x="76.0" y="230.3" font-family="display600" font-size="29.0" font-weight="400" fill="#5e1224" text-anchor="start" font-style="italic" letter-spacing="0">Trois entrées d'analyse : qui raconte, quand, et par quels symboles.</text>
+<rect x="76.0" y="275.32" width="10" height="10" fill="#5e1224" transform="rotate(45 81.0 280.32)"/>
+<text x="102.0" y="288.3" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Focalisation interne : tout passe par le regard de l'enfant.</text>
+<rect x="972.0" y="275.32" width="10" height="10" fill="#7d6314" transform="rotate(45 977.0 280.32)"/>
+<text x="998.0" y="288.3" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Récit rétrospectif : un adulte se souvient de son enfance.</text>
+<rect x="76.0" y="323.32" width="10" height="10" fill="#7d6314" transform="rotate(45 81.0 328.32)"/>
+<text x="102.0" y="336.3" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">La boîte : mémoire, refuge, monde imaginaire.</text>
+<rect x="972.0" y="323.32" width="10" height="10" fill="#7d6314" transform="rotate(45 977.0 328.32)"/>
+<text x="998.0" y="336.3" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">La lampe à pétrole : le progrès qui entre dans la maison.</text>
+<rect x="76.0" y="371.32" width="10" height="10" fill="#7d6314" transform="rotate(45 81.0 376.32)"/>
+<text x="102.0" y="384.3" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Les bracelets : la superstition qui scelle le malheur.</text>
+<rect x="972.0" y="371.32" width="10" height="10" fill="#5e1224" transform="rotate(45 977.0 376.32)"/>
+<text x="998.0" y="384.3" font-family="body" font-size="28.0" font-weight="400" fill="#17120e" text-anchor="start" letter-spacing="0">Style : phrases simples, oralité, mots arabes expliqués.</text>
 <line x1="76" y1="1006" x2="1844" y2="1006" stroke="#d9cdb2" stroke-width="1"/>
 <rect x="76" y="1019" width="74" height="14" fill="#5e1224"/>
 <text x="81.0" y="1029.0" font-family="ui500" font-size="8.5" font-weight="400" fill="#f7f1e3" text-anchor="start" letter-spacing="1.2">Analyse</text>

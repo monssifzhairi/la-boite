@@ -183,3 +183,49 @@
     padding-right: 0;
   }
 }
+
+/* ------------------------------------------------------------------ */
+/* Planches gravées (mode présentation)                                */
+/* ------------------------------------------------------------------ */
+
+/*
+  Le cadre `Image` de Next est rempli en `fill` : le parent doit donc être
+  positionné. Sans cela, l'image se déploie hors de son cadre.
+  `data-plate` isole les cas où la planche est posée en fond de page.
+*/
+@layer components {
+  .plate-frame {
+    position: relative;
+    overflow: hidden;
+    background: var(--color-ivoire);
+  }
+
+  .plate-frame img {
+    object-fit: cover;
+  }
+
+  /* La pleine page : la gravure est la page, le texte flotte dessus. */
+  [data-plate="pleine"] {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+
+  [data-plate="pleine"] figcaption {
+    display: none;
+  }
+
+  [data-plate="pleine"] .plate-frame {
+    height: 100%;
+  }
+
+  [data-plate="pleine"] .plate-frame::before,
+  [data-plate="pleine"] .plate-frame::after {
+    display: none;
+  }
+}
+
+/* En pleine page, les filets de la planche disparaissent : c'est la page. */
+[data-plate="pleine"] .plate-filet {
+  display: none;
+}

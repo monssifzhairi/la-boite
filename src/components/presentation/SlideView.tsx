@@ -138,12 +138,12 @@ function Bandeau({
   className?: string;
 }) {
   return (
-    <article className={cx("flex w-full max-w-[118rem] flex-1 flex-col justify-center py-2", className)}>
+    <article className={cx("flex w-full max-w-[118rem] flex-1 flex-col justify-center py-2 [&>ul]:mt-4", className)}>
       {children}
       <Plate
         plate={plate}
         numero={numero}
-        className="mt-5 h-[30vh] max-h-[22rem] min-h-40 w-full shrink-0 [&>figcaption]:mt-1.5"
+        className="mt-4 h-[34vh] max-h-[24rem] min-h-40 w-full shrink-0 [&>figcaption]:mt-1.5"
       />
     </article>
   );
@@ -179,7 +179,7 @@ function SlideContenuView({
   );
 
   const points = (
-    <ul className="mt-6 grid max-w-[64rem] gap-x-10 gap-y-3 sm:grid-cols-2">
+    <ul className="mt-6 grid max-w-[64rem] grid-cols-1 gap-x-14 gap-y-3 sm:grid-cols-2">
       {slide.points.map((point, i) => (
         <li key={i} className="flex items-start gap-3">
           <span
@@ -189,7 +189,7 @@ function SlideContenuView({
               point.interpretation ? "bg-or-profond/70" : "bg-bordeaux"
             )}
           />
-          <span className="font-body text-[1.28rem] leading-snug text-encre lg:text-[1.45rem]">
+          <span className="min-w-0 font-body text-[1.28rem] leading-snug text-encre lg:text-[1.45rem]">
             {point.texte}
           </span>
         </li>
@@ -298,12 +298,8 @@ function SlideChapitreView({
     return (
       <article className="relative flex w-full max-w-[118rem] flex-1 items-stretch">
         {/* la gravure est la page elle-même : posée en fond, elle épouse tout */}
-        <div className="absolute inset-0 -z-10">
-          <Plate
-            plate={plate}
-            numero=""
-            className="h-full w-full [&>figcaption]:hidden [&>div]:h-full [&>div]:border-0 [&>div>span]:hidden"
-          />
+        <div className="absolute inset-0 -z-10" data-plate="pleine">
+          <Plate plate={plate} className="h-full w-full" />
         </div>
         <div
           className={cx(
@@ -366,13 +362,8 @@ function SlideSeuilView({
   if (plate) {
     return (
       <article className="relative flex w-full max-w-[118rem] flex-1 items-center">
-        <div className="absolute inset-0 -z-10">
-          <Plate
-            plate={plate}
-            numero=""
-            prioritaire={ouverture}
-            className="h-full w-full [&>figcaption]:hidden [&>div]:h-full [&>div]:border-0 [&>div>span]:hidden"
-          />
+        <div className="absolute inset-0 -z-10" data-plate="pleine">
+          <Plate plate={plate} prioritaire={ouverture} className="h-full w-full" />
         </div>
 
         {/* voile protecteur : le texte est toujours lisible sur la gravure */}

@@ -21,7 +21,7 @@ interface PlateProps {
 export default function Plate({ plate, className, prioritaire = false, numero }: PlateProps) {
   return (
     <figure className={cx("flex flex-col", className)}>
-      <div className="relative overflow-hidden bg-ivoire">
+      <div className="plate-frame">
         <Image
           src={`/plates/${plate.fichier}.jpg`}
           alt=""
@@ -33,10 +33,13 @@ export default function Plate({ plate, className, prioritaire = false, numero }:
           style={{ objectPosition: plate.cadrage ?? "center" }}
         />
         {/* filets de la planche : le double trait de l'imprimerie */}
-        <span aria-hidden="true" className="pointer-events-none absolute inset-0 border border-encre/55" />
         <span
           aria-hidden="true"
-          className="pointer-events-none absolute inset-[6px] border border-encre/30"
+          className="plate-filet pointer-events-none absolute inset-0 border border-encre/55"
+        />
+        <span
+          aria-hidden="true"
+          className="plate-filet pointer-events-none absolute inset-[6px] border border-encre/30"
         />
       </div>
       <figcaption className="mt-2 font-display text-[0.78rem] leading-snug text-encre-doux italic">

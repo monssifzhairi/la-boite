@@ -88,7 +88,9 @@ def entete_titre(slide, x, y, largeur_max, taille_titre=62, part=True):
     out = []
     if part:
         out.append(surtitre(x, y, slide["partie"]))
-        y += 34  # surtitre (13,6 px) puis titre
+        # la ligne de base du titre doit descendre d'au moins la hauteur de
+        # capitale du titre, sinon les deux se chevauchent
+        y += max(34, taille_titre * 0.78)
     lignes = couper(slide["titre"], largeur_max, taille_titre, "display700")
     out.append(bloc := "")
     for i, l in enumerate(lignes):
@@ -112,7 +114,7 @@ def points_liste(points, x, y, largeur_col, deux_colonnes=True):
     interligne = 36
     gap = 12
     colonnes = 2 if deux_colonnes else 1
-    larg = (largeur_col - 40) / colonnes
+    larg = (largeur_col - 56) / colonnes
     col_hauteurs = [0] * colonnes
     for pt in points:
         lignes = couper(pt["texte"], larg - 26, taille, "body")
@@ -184,13 +186,15 @@ def rendu_contenu(slide, numero, total):
         y0 = 76
         ent, y = entete_titre(slide, MARGE, y0 + 20, W - 2 * MARGE - 420, 60)
         out.append(ent)
-        bandeau_h = 330
+        bandeau_h = 380
         by = max(y + 24, 196)
         out.append(image(plate["fichier"], MARGE, by, W - 2 * MARGE, bandeau_h))
         leg, ly = legende(plate, MARGE, by + bandeau_h + 18, str(numero).zfill(2))
         out.append(leg)
         pts, py = points_liste(slide["points"], MARGE, ly + 44, W - 2 * MARGE)
         out.append(pts)
+        if py > H - 96:
+            alerte(slide["id"], f"points sous l'ancrage : {py:.0f}px")
         if py > H - 110:
             alerte(slide["id"], f"débordement bas : points jusqu'à {py:.0f}px")
         out.append(ligne_ancrage(slide, MARGE, H - 74, W - 2 * MARGE))

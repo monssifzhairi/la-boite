@@ -46,7 +46,16 @@ const planches = [
   ["s09-lampe.png", "s09-lampe"],
   ["s10-desapparition.png", "s10-desapparition"],
   // recadrages pour la composition en bandeau
-  ["chapitre-lampe.png", "lampe-bandeau", { crop: [0, 0.55, 1.0, 0.315] }],
+  ["s11-coiffeur.png", "chapitre-5"],
+  ["s12-kissaria.png", "chapitre-6"],
+  ["s13-achoura.png", "chapitre-7"],
+  ["s14-ruine.png", "chapitre-9"],
+  ["s15-voyant.png", "chapitre-10"],
+  ["s16-retour.png", "chapitre-12"],
+  ["s17-chronologie.png", "chronologie"],
+  ["s18-parents.png", "personnages"],
+  ["s19-quartier.png", "quartier"],
+  ["s20-themes.png", "themes"],
 ];
 
 // Détecte le filet doré de la planche et renvoie la boîte à conserver.

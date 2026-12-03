@@ -996,10 +996,73 @@
    "papier": "gauche",
    "cadrage": "center"
   },
-  "conclusion": {
-   "fichier": "conclusion",
+  "chapitre-5": {
+   "fichier": "chapitre-5",
    "mode": "demi",
-   "legende": "La boîte rouverte : ce qu'un enfant y garde ne se referme pas.",
+   "legende": "Le coiffeur, sa chaise vide et son miroir.",
+   "papier": "gauche",
+   "cadrage": "82% center"
+  },
+  "chapitre-6": {
+   "fichier": "chapitre-6",
+   "mode": "pleine",
+   "legende": "À la Kissaria : les gilets neufs de la fête.",
+   "papier": "gauche",
+   "cadrage": "85% center"
+  },
+  "chapitre-7": {
+   "fichier": "chapitre-7",
+   "mode": "bandeau",
+   "legende": "Achoura : les tambours entrent dans la rue.",
+   "papier": "gauche",
+   "cadrage": "center"
+  },
+  "chapitre-9": {
+   "fichier": "chapitre-9",
+   "mode": "pleine",
+   "legende": "La natte roulée au-dessus de l'atelier de tissage.",
+   "papier": "gauche",
+   "cadrage": "78% center"
+  },
+  "chapitre-10": {
+   "fichier": "chapitre-10",
+   "mode": "demi",
+   "legende": "Chez le voyant : le panier aux objets.",
+   "papier": "gauche",
+   "cadrage": "72% center"
+  },
+  "chapitre-12": {
+   "fichier": "chapitre-12",
+   "mode": "pleine",
+   "legende": "Le père revenu, la boîte rouverte.",
+   "papier": "gauche",
+   "cadrage": "80% center"
+  },
+  "chronologie": {
+   "fichier": "chronologie",
+   "mode": "bandeau",
+   "legende": "Une année de Fez, du froid des premières pages à la chaleur du départ.",
+   "papier": "gauche",
+   "cadrage": "center"
+  },
+  "personnages-principaux": {
+   "fichier": "personnages",
+   "mode": "demi",
+   "legende": "Une femme de parole, un enfant qui regarde.",
+   "papier": "droite",
+   "cadrage": "center"
+  },
+  "personnages-secondaires": {
+   "fichier": "quartier",
+   "mode": "bandeau",
+   "legende": "Dar Chouafa : le puits de lumière et le chant des voisinages.",
+   "papier": "gauche",
+   "cadrage": "center"
+  },
+  "themes": {
+   "fichier": "themes",
+   "mode": "demi",
+   "legende": "L'imaginaire : la boîte comme passage entre deux mondes.",
    "papier": "gauche",
    "cadrage": "center"
   }
