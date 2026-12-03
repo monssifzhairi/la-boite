@@ -305,11 +305,11 @@ export interface Incertitude {
 export const INCERTITUDES: Incertitude[] = [
   {
     id: "D1",
-    detail: "Chapitre de l'incident des bracelets",
+    detail: "Chapitre de l'épisode des bracelets et de la bagarre au souk",
     divergence:
-      "Chapitre VIII d'après S2, S4 et S5 (concordants) ; quelques fiches le situent au chapitre VII.",
+      "Chapitre VIII pour S2, S4, S6 et le texte du chapitre, concordants ; quelques fiches le rattachent au chapitre VII.",
     traitement:
-      "Retenir le chapitre VIII (majorité des sources) ; vérification contre l'édition Seuil en Phase 3.",
+      "Retenir le chapitre VIII (sources concordantes et identifiables) ; vérification sur l'édition imprimée ensuite.",
   },
   {
     id: "D2",

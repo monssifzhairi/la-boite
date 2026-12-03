@@ -428,18 +428,20 @@ export const SLIDES: Slide[] = [
     chapeau:
       "Une sortie familiale au souk tourne au conflit : l'argent, la honte et la superstition se mêlent.",
     evenements: [
+      "La chaleur vide le msid : les cours se déplacent dans un petit sanctuaire.",
       "Le père emmène sa famille au souk des bijoutiers.",
       "Une bagarre éclate avec un dellal : le père a le visage ensanglanté.",
       "Lalla Zoubida refuse les bracelets, qu'elle croit maléfiques.",
-      "L'enfant tombe malade ; un remariage est annoncé.",
+      "Lalla Aïcha annonce que son mari a pris une seconde épouse.",
     ],
     personnages: ["Maâlem Abdeslam", "Lalla Zoubida", "Sidi Mohammed", "Fatma Bziouya", "Lalla Aïcha"],
     portee:
       "La superstition et la rumeur aggravent une situation déjà fragile.",
     ancrage: {
       nature: "fait",
-      sources: ["S2", "S4"],
-      reserve: "D1 : le chapitre de l'incident est le VIII selon S2, S4 et S5 concordants.",
+      sources: ["S2", "S4", "S6"],
+      reserve:
+        "D1 : quelques fiches placent l'incident des bracelets au chapitre VII ; S2, S4, S6 et le texte du chapitre le situent au VIII.",
     },
     note: {
       audience: "Un achat qui tourne mal et une peur superstitieuse.",

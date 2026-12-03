@@ -31,7 +31,7 @@ S10 (Riwaya, analyse), S11–S13 (biographie et presse), S17 (bibliographie).
 | 11 | Chapitre V | Fait | S2, S4 | Emplacement de la chaînette (D2) |
 | 12 | Chapitre VI | Fait | S2, S4 | — |
 | 13 | Chapitre VII | Fait | S2, S4 | Distinguer les deux coiffeurs |
-| 14 | Chapitre VIII | Fait | S2, S4 | Chapitre de l'incident (D1) |
+| 14 | Chapitre VIII | Fait | S2, S4, S6 | Numérotation du chapitre (D1) |
 | 15 | Chapitre IX | Fait | S2, S4 | Nature de l'emploi du père non précisée |
 | 16 | Chapitre X | Fait | S2, S4 | Rapprochement panier/boîte = interprétation |
 | 17 | Chapitre XI | Fait | S2, S4, S6 | Salama annonce le divorce, Zhor le confirme |
@@ -55,7 +55,7 @@ isolé : chacun de ses corrigés est sourcé, voir § 3.
 
 | Réf. | État en Phase 1 | Traitement en Phase 2 |
 |---|---|---|
-| **D1** — chapitre des bracelets | Contesté | Retenu au **chapitre VIII** (S2, S4, S5 concordants). Signalé en note de vigilance. |
+| **D1** — chapitre des bracelets | Divergence de numérotation | Retenu au **chapitre VIII** (S2, S4, S6 et le texte du chapitre concordants) ; quelques fiches disent VII. Signalé dans l'ancrage. |
 | **D2** — chaînette volée par le chat | Contesté (V ou VI) | **Résolu** : S4, S6 et les résumés détaillés placent l'épisode à la fin du **chapitre V**. Le deck le situe là et signale le désaccord de quelques fiches. |
 | **D3** — contenu de la boîte | Listes divergentes | Liste présentée comme « celle des analyses » (S6), jamais comme une citation. |
 | **D4** — « premier roman marocain » | Nuance nécessaire | Formulation « longtemps présenté comme… » + réserve explicite (D4) sur la diapositive 4. |
@@ -63,7 +63,7 @@ isolé : chacun de ses corrigés est sourcé, voir § 3.
 | **D6** — titres de chapitres | Inexistants | Numérotation romaine + sous-titre éditorial, avec note de vigilance au chapitre I. |
 | **D7** — pagination | Variable selon l'édition | **Aucune référence de page** dans le deck. |
 | **D8** — citation de l'incipit | Non vérifiée sur l'édition | **Aucune citation** dans le deck, y compris dans les notes. |
-| **D9** — déménagement du msid | Signalé par S4 seul | **Non repris** dans le deck : une seule source, donc écarté. |
+| **D9** — déménagement du msid | **Résolu : attesté** | Présent au chapitre VIII chez S4, S6 et les résumés détaillés, et confirmé par le texte du chapitre. Il figure désormais sur la diapositive 14. |
 | **D10** — qui annonce le divorce | **Non retenue** : vérification faite, il n'y a pas de divergence | Salama annonce la nouvelle et Zhor la confirme (S2, S4, S6). Le chapitre XI énonce ce fait sans réserve. |
 
 ---
